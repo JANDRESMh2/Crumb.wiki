@@ -1,0 +1,6 @@
+﻿- [Home](Home)
+- **Activities**
+  - [1 Working Team](Activities/1-Working-Team)
+  - [2 Product Vision Board](Activities/2-Product-Vision-Board)
+  - [3 Requirements Prioritisation (MoSCoW)](Activities/3-Requirements-Prioritisation)
+  - [4 Requirements Specification](Activities/4-Requirements-Specification)
