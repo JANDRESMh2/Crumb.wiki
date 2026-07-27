@@ -7,7 +7,7 @@
 | Isabella Hernández Posada | @IsaHernandezPosada | Scrum Master |
 | Isabela Ruiz de la Ossa | @SailBliss | Developer |
 | Jose Andres Mendoza | @JANDRESMh2 | Developer |
-| Juan Manuel Ramirez Wilches | @________ | Developer |
+| Juan Manuel Ramirez Wilches | @Juanrw7 | Developer |
 ## 2 Product Vision Board
 
 <img width="1920" height="1080" alt="1" src="https://github.com/user-attachments/assets/d4edc8f2-3702-419c-880d-48b66065a22b" />
