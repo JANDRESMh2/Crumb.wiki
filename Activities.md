@@ -10,4 +10,5 @@
 | Juan Manuel Ramirez Wilches | @________ | ________ |
 
 ## 2 Product Vision Board
-<img width="1420" height="920" alt="Product Vision Equipo 1" src="https://github.com/user-attachments/assets/27adbb16-f4af-4950-ad00-d22dbd25e553" />
+
+<img width="1920" height="1080" alt="1" src="https://github.com/user-attachments/assets/d4edc8f2-3702-419c-880d-48b66065a22b" />
