@@ -16,4 +16,5 @@
 | Jose Andres Mendoza | | | |
 | Juan Manuel Ramirez Wilches | | | |
 
-Weekly Report (29/07 - 04/08)
+## Weekly Report (29/07 - 04/08)
+
