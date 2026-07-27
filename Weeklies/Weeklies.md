@@ -12,7 +12,6 @@
 
 | Team Member | 1. Tasks Completed Last Week | 2. Problems or Blockers | 3. Plan for This Week |
 |--------------|------------------------------|--------------------------|-----------------------|
-| Isabella Hernández Posada | | | |
-| Isabela Ruiz de la Ossa | | | |
+| Isabella Hernández Posada | • Finalized the MoSCoW prioritization (16 Must Have, 16 Should Have, 4 Could Have, 2 Won't Have), verified against the team-size guidance provided by the professor.<br>• Rewrote all 38 functional requirements using the formal specification template, including system, priority, actor, object, and validation criteria for each one.<br>• Organized and populated the GitHub Wiki with the Working Team, Requirements Prioritisation (MoSCoW), and Requirements Specification sections. | None. | • Add the remaining Should Have and Could Have requirements as issues in the backlog.<br>• Distribute requirements across Sprints 1 to 4 and assign team members based on individual capacity.<br>• Prepare for the Sprint 1 development kickoff. || Isabela Ruiz de la Ossa | | | |
 | Jose Andres Mendoza | | | |
 | Juan Manuel Ramirez Wilches | | | |
