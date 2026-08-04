@@ -38,7 +38,7 @@ The team must confirm the final user roles, permissions, preferred interface lan
 
 ## 1.4. Limitations
 
-**Project constraints imposed by the course:**
+**Limitations imposed by the course:**
 
 - The solution must be a web application developed with Python and Django, following Django's MVT organization and a layered separation of concerns.
 - The project must include data analytics and must go beyond basic CRUD operations.
