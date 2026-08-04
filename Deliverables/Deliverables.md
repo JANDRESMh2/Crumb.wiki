@@ -38,17 +38,23 @@ The team must confirm the final user roles, permissions, preferred interface lan
 
 ## 1.4. Limitations
 
-- The solution must be a web application developed with Python and Django.
+**Project constraints imposed by the course:**
+
+- The solution must be a web application developed with Python and Django, following Django's MVT organization and a layered separation of concerns.
 - The project must include data analytics and must go beyond basic CRUD operations.
-- Code must be organized in the corresponding MVT/layered structure with separation of concerns.
 - Project artifacts and requirements must be written in English and managed through GitHub.
-- The semester schedule, team capacity, and four-sprint structure limit the number of advanced integrations that can be implemented.
-- Barcode, camera, NFC, WhatsApp, and AI functions depend on compatible devices, third-party services, permissions, and internet connectivity.
-- Personal and business data must only be accessible to authenticated and authorized users.
 - The final hosting platform, database engine, supported browsers, retention period, and third-party service limits must be confirmed by the team and validated with the professor.
+
+**General limitations:**
+
 - Regulatory policies: Crumb does not process payment information in this version, so no payment-related regulatory compliance (e.g., PCI-DSS) applies.
+- Hardware limitations: Barcode scanning, camera-based photo recognition, and NFC identification depend on compatible devices, third-party services, and stable internet connectivity; the exact supported hardware must be confirmed by the team after the proof of concept.
+- Interfaces to other applications: The team is still evaluating the feasibility of integrating Crumb with WhatsApp as a notification channel; this integration is not planned for the current version but remains under consideration for future iterations.
+- Parallel operation: Crumb is designed for a single bakery administrator/staff role per tenant; concurrent multi-branch or multi-location operation is not addressed in this version.
 - Audit functions: Audit needs are covered by the user activity log (DR08), which records the user, action, and timestamp of data-changing operations; no additional formal audit trail is planned for this version.
 - Control functions: Control needs are covered by the data validation rules already defined at the requirement level (e.g., low-stock thresholds greater than zero, required fields for business profile setup); no separate control subsystem is planned for this version.
 - Signal handshake protocols: Not applicable, since Crumb is a web application that communicates over standard HTTP/HTTPS and does not interface with hardware requiring low-level signal handshake protocols (e.g., XON-XOFF, ACK-NACK).
+- Quality requirements: As an academic capstone project developed by a team of four students within a single semester, the system's scope and quality guarantees (e.g., performance, scalability) are bounded by the team's available time and technical capacity, and prioritize core reliability over advanced non-functional guarantees.
 - Criticality of the application: Crumb is a business-support tool; it is not a safety-critical or life-critical system.
+- Safety and security considerations: Personal and business data must only be accessible to authenticated and authorized users; passwords must never be stored in plain text.
 - Physical/mental considerations: Crumb will be used in an active bakery environment, where staff may have flour- or dough-covered hands, work near heat sources, remain standing, or move frequently between stations. The interface should therefore prioritize large touch targets and minimal typing, though this has not yet been validated with real bakery staff and is identified as a design risk to test during development.
