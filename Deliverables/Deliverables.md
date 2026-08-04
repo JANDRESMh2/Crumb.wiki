@@ -68,7 +68,7 @@ Each requirement uses SHALL for mandatory functionality, SHOULD for recommended 
 | ID | Requirement | Priority |
 |---|---|---|
 | FR01 | The Crumb system shall provide the bakery administrator with the ability to register a new ingredient, including its name, quantity, unit of measure, and expiration date, within 3 seconds. | Must |
-| FR02 | The Crumb system shall provide the bakery administrator with the ability to select the unit of measure (kilograms, grams, units, or liters) for each ingredient at the moment of registration, within 2 seconds. | Must |
+| FR02 | The Crumb system shall provide the bakery administrator with the ability to select the unit of measure (kilograms, grams, units, or liters) for each ingredient at the moment of registration, restricting the selection to those four supported units, within 2 seconds. | Must |
 | FR03 | The Crumb system shall provide the bakery administrator with the ability to edit the data of an existing ingredient within 3 seconds. | Must |
 | FR04 | The Crumb system shall provide the bakery administrator with the ability to delete an existing ingredient from the inventory within 2 seconds. | Must |
 | FR05 | The Crumb system shall provide the bakery administrator with the ability to view all the ingredients currently registered in the inventory within 3 seconds. | Must |
@@ -76,7 +76,7 @@ Each requirement uses SHALL for mandatory functionality, SHOULD for recommended 
 | FR07 | The Crumb system shall provide the bakery administrator with the ability to register a stock-in movement (ingredient purchase) within 3 seconds. | Must |
 | FR08 | The Crumb system shall provide the bakery administrator with the ability to register the consumption of an ingredient within 3 seconds. | Must |
 | FR09 | The Crumb system shall provide the bakery administrator with the ability to register the bakery's business profile information (name, address, contact data) during initial setup, in which at least the bakery name and address are required to complete the setup. | Must |
-| FR10 | The Crumb system shall provide the bakery administrator with the ability to configure the low-stock threshold for each ingredient, in values greater than zero. | Must |
+| FR10 | The Crumb system shall provide the bakery administrator with the ability to configure the low-stock threshold for each ingredient, accepting only numeric values greater than zero. | Must |
 | FR11 | While an ingredient's quantity is below its configured low-stock threshold, the Crumb system shall display a low-stock alert to the bakery administrator within 2 seconds. | Must |
 | FR12 | The Crumb system shall provide the bakery administrator with the ability to register the daily production of baked products within 3 seconds. | Must |
 | FR13 | The Crumb system shall provide the bakery administrator with the ability to register the daily sales of baked products within 3 seconds. | Must |
