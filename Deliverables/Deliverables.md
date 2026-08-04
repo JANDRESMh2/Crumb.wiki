@@ -1,5 +1,5 @@
 1. Introduction
-1.1. Product perspective
+## 1.1. Product perspective
 
 Crumb is a web-based information system intended to support small bakery operations. It centralizes ingredient inventory, stock movements, production, sales, losses, alerts, and historical data so that bakery administrators can make operational decisions using consistent and traceable information.
 
