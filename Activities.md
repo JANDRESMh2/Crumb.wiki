@@ -89,9 +89,9 @@
 | FR27 | As soon as the business day ends, the Crumb system **should generate** an automatic daily closing summary within 5 seconds. | Should |
 | FR28 | The Crumb system **should record** each action performed by the bakery administrator in an activity log, including the date, time, and type of action performed, within 1 second of the action. | Should |
 | FR29 | The Crumb system **should provide** the bakery administrator with the ability to configure the notification preferences for each alert type available in the system, within 2 seconds. | Should |
+| FR30 | The Crumb system should provide the bakery administrator with the ability to edit the bakery's business profile information within 3 seconds. | Should |
 | FR31a | The Crumb system should provide the bakery administrator with the ability to register a user account within 3 seconds. | Should |
 | FR31b | The Crumb system should provide the bakery administrator with the ability to authenticate using the registered account within 3 seconds. | Should |
-| FR31 | The Crumb system **should provide** the bakery administrator with the ability to register a user account and subsequently authenticate with it, within 3 seconds. | Should |
 | FR32 | The Crumb system **should provide** the bakery administrator with the ability to recover the account password within 3 seconds. | Should |
 | FR33 | The Crumb system **could provide** the bakery administrator with the ability to view a dashboard summarizing the bakery's key inventory and sales indicators within 3 seconds. | Could |
 | FR34 | The Crumb system **could provide** the bakery administrator with the ability to schedule a future order of ingredients at least 24 hours in advance. | Could |
