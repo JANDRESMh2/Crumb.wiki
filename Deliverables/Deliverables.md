@@ -140,7 +140,7 @@ Each requirement uses SHALL for mandatory functionality, SHOULD for recommended 
 | DR10b | The Crumb system shall prevent orphan references between related entities. | Must |
 
 
-# 2. Link video: https://canva.link/0hqb3htiih4x3bx
+# 3. Link video: https://canva.link/0hqb3htiih4x3bx
 
 
 
