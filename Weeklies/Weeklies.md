@@ -17,5 +17,11 @@
 | Jose Andres Mendoza | Organized and configured the GitHub repository permissions, ensuring that collaborators had the appropriate access levels. Structured and managed the GitHub Project, including setting up the project board, organizing workflows, and configuring task tracking to improve collaboration, visibility, and project management across the team. |None. | Organized and prioritized the requirements for the upcoming sprint. |
 | Juan Manuel Ramirez Wilches |Made corrections to the wording and explanation of some functional requirements.<br>Updated the weeklies section of the project by adding the previous one from the Excel sheet.<br>Labeled and added the description of the functional requirements seen in the issues and project section of the repository. |None. |Analyze the functional requirements that are due, in order to divide them between group members based on our individual capacity. |
 
-## Weekly Report (29/07 - 04/08)
+## Week (29/07 - 04/08)
 
+| Team Member | 1. Tasks Completed Last Week | 2. Problems or Blockers | 3. Plan for This Week |
+|---|---|---|---|
+| Isabella Hernández Posada | • Organized and led the team meeting to align on remaining tasks and pending deliverables.<br>• Followed up on the team's task distribution, ensuring each member reviewed and provided feedback on the requirements document.<br>• Monitored GitHub compliance, ensuring the wiki, Project board, and weekly reports stayed up to date.<br>• Coordinated the start of video production with the team.<br>• Reviewed and corrected inconsistencies across the Word document and the GitHub Wiki to keep both aligned. | • None this week; the GitHub Project board permission issue from the previous week was resolved. | • Finalize and record the project video with all four team members.<br>• Complete the team retrospective (Continue / Start / Stop) with input from all members.<br>• Ensure all four team members complete their individual entries in the Weekly Report.<br>• Perform a final consistency check between the Word document and the GitHub Wiki before submission.<br>• Incorporate the professor's feedback on the document and organize the necessary adjustments accordingly.<br>• Prepare for next week's delivery, which requires a more formal, functional deliverable from the team (e.g., proof of concept and high-level architecture), not just documentation. |
+| Isabela Ruiz de la Ossa | | | |
+| Jose Andres Mendoza | | | |
+| Juan Manuel Ramirez Wilches | | | |
