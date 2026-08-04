@@ -139,11 +139,61 @@ Each requirement uses SHALL for mandatory functionality, SHOULD for recommended 
 | DR10a | The Crumb system shall preserve historical operational records after related catalog records are deactivated. | Must |
 | DR10b | The Crumb system shall prevent orphan references between related entities. | Must |
 
+### b) Frequency of use
+
+| Entity | Primary Workload Category | Read Volume/Pattern | Write Volume/Pattern | Read/Write Ratio | Peak Usage Windows |
+|---|---|---|---|---|---|
+| Bakery | Static / Multi-tenant Context | Very High | Very Low | 99% R / 1% W | Continuous business hours |
+| User | Auth & Session Tracking | Very High | Low | 95% R / 5% W | Opening/closing shifts |
+| Ingredient | High-Frequency OLTP | High | High | 60% R / 40% W | Peak sales & production hours |
+| UnitOfMeasure | Static Reference Catalog | High | Extremely Low | 99% R / 1% W | Uniform across sessions |
+| IngredientCategory | Static Reference Catalog | High | Extremely Low | 99% R / 1% W | Uniform across sessions |
+| Recipe | Master Production Data | High | Low | 90% R / 10% W | Early morning production planning |
+| RecipeIngredient | Master Production Data | High | Low | 90% R / 10% W | Early morning production planning |
+| Product | High-Frequency OLTP | High | Low | 95% R / 5% W | Peak sales hours |
+| StockMovement | Write-Heavy Ledger | Low/Moderate | High | 20% R / 80% W | Peak sales & production hours |
+| AlertConfiguration | Automated Background | High | Low | 95% R / 5% W | Periodic automated checks |
+| ProductionRecord | Shift / Batch Operational | Moderate | Moderate | 40% R / 60% W | Production completion times |
+| SalesRecord | High-Frequency OLTP | Moderate | High | 10% R / 90% W | Customer peak traffic hours |
+| UnsoldRecord | Batch Operational | Low | Moderate | 20% R / 80% W | Bakery closing time |
+| LossRecord | Operational Event-Driven | Low | Low to Moderate | 20% R / 80% W | End of shift / expiration checks |
+| ScheduledOrder | Operational OLTP | Moderate | Low to Moderate | 70% R / 30% W | Order intake & morning dispatch |
+| ScheduledOrderItem | Operational OLTP | Moderate | Low to Moderate | 70% R / 30% W | Order intake & morning dispatch |
+| NotificationPreference | Automated Background | Moderate | Very Low | 95% R / 5% W | Event-triggered (alerts) |
+| ActivityLog | Immutable Event Stream | Low | Very High | 5% R / 95% W | Continuous full operational load |
+| BarcodeIdentifier | Hardware Scanning | High | Low | 90% R / 10% W | Receiving stock & POS scanning |
+| NFCIdentifier | Hardware Scanning | High | Low | 90% R / 10% W | Shift login & inventory checks |
+
+### c) Database access rights
+
+Create (C), Read (R), Update (U), Delete (D)
+
+| # | Entity | Admin / Bakery Owner | Employee / Operator | Automated System Worker | Audit Worker |
+|---|---|---|---|---|---|
+| 1 | Bakery | R, U | R | R | No Access |
+| 2 | User | C, R, U, D | R, U | R | No Access |
+| 3 | NotificationPreference | C, R, U | C, R, U | R | No Access |
+| 4 | UnitOfMeasure | C, R, U | R | R | No Access |
+| 5 | IngredientCategory | C, R, U, D | R | R | No Access |
+| 6 | Ingredient | C, R, U, D | R | R, U | No Access |
+| 7 | Product | C, R, U, D | R | R | No Access |
+| 8 | Recipe | C, R, U, D | R | R | No Access |
+| 9 | RecipeIngredient | C, R, U, D | R | R | No Access |
+| 10 | StockMovement | C, R, U | C, R | C | No Access |
+| 11 | ProductionRecord | C, R, U, D | C, R | R | No Access |
+| 12 | SalesRecord | C, R, U, D | C, R | R | No Access |
+| 13 | UnsoldRecord | C, R, U, D | C, R | R | No Access |
+| 14 | LossRecord | C, R, U, D | C, R | R | No Access |
+| 15 | ScheduledOrder | C, R, U, D | C, R, U | R | No Access |
+| 16 | ScheduledOrderItem | C, R, U, D | C, R, U | R | No Access |
+| 17 | AlertConfiguration | C, R, U, D | R | R, U | No Access |
+| 18 | ActivityLog | R | No Access | C | C, R |
+| 19 | BarcodeIdentifier | C, R, U, D | R | R | No Access |
+| 20 | NFCIdentifier | C, R, U, D | R | R | No Access |
 
 # 3. Link video: https://canva.link/0hqb3htiih4x3bx
 
 # 4. Document Link: https://docs.google.com/document/d/1x63MDxlwIHS83-htHFItihAIOuoU99BDtHPsGL6RofA/edit?usp=sharing
-
 
 
 **Proposed core entities and relationships:** Bakery, User, Ingredient, UnitOfMeasure, IngredientCategory, StockMovement, AlertConfiguration, Product, ProductionRecord, SalesRecord, UnsoldRecord, LossRecord, ScheduledOrder, ScheduledOrderItem, NotificationPreference, ActivityLog, BarcodeIdentifier, and NFCIdentifier. One Bakery has many Users, Ingredients, Products, and operational records. One Ingredient has many StockMovements and may belong to one IngredientCategory. One ProductionRecord and one SalesRecord reference one Product. One ScheduledOrder has many ScheduledOrderItems.
