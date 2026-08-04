@@ -17,7 +17,7 @@
 | Jose Andres Mendoza | Organized and configured the GitHub repository permissions, ensuring that collaborators had the appropriate access levels. Structured and managed the GitHub Project, including setting up the project board, organizing workflows, and configuring task tracking to improve collaboration, visibility, and project management across the team. |None. | Organized and prioritized the requirements for the upcoming sprint. |
 | Juan Manuel Ramirez Wilches |Made corrections to the wording and explanation of some functional requirements.<br>Updated the weeklies section of the project by adding the previous one from the Excel sheet.<br>Labeled and added the description of the functional requirements seen in the issues and project section of the repository. |None. |Analyze the functional requirements that are due, in order to divide them between group members based on our individual capacity. |
 
-## Week (29/07 - 04/08)
+## Weekly Report (29/07 - 04/08)
 
 | Team Member | 1. Tasks Completed Last Week | 2. Problems or Blockers | 3. Plan for This Week |
 |---|---|---|---|
