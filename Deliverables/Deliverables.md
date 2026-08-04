@@ -191,6 +191,322 @@ Create (C), Read (R), Update (U), Delete (D)
 | 19 | BarcodeIdentifier | C, R, U, D | R | R | No Access |
 | 20 | NFCIdentifier | C, R, U, D | R | R | No Access |
 
+c) 1. Tenant & Authentication Domain
+
+
+1. Entity: Bakery
+Description: Represents the root organizational tenant. All operational data is scoped to a specific bakery to guarantee multi-tenant isolation.
+Attributes:
+bakery_id (PK, UUID): Unique identifier for the bakery profile.
+name (String, Required): Business name.
+address (String, Optional): Physical location.
+phone (String, Optional): Primary contact phone number.
+email (String, Optional): Primary business email.
+tax_id (String, Optional): Tax registration identifier.
+created_at, updated_at (Timestamps): System creation and modification metadata.
+Relationships: 1 to Many with User, Ingredient, IngredientCategory, Product, Recipe, ProductionRecord, SalesRecord, UnsoldRecord, LossRecord, ScheduledOrder, and ActivityLog.
+Traceability: Fulfills DR04.
+2. Entity: User
+Description: Represents accounts authorized to interact with the system under a specific bakery tenant.
+Attributes:
+user_id (PK, UUID): Unique user identifier.
+bakery_id (FK, UUID, Required): Reference to parent Bakery.
+username (String, Unique, Required): Login handle.
+email (String, Unique, Required): User contact email.
+password_hash (String, Required): Cryptographically hashed credential (never plain text).
+first_name, last_name (String, Optional): Personal identity attributes.
+role (Enum: Admin, Employee, Required): Access privilege level.
+is_active (Boolean, Default: True): Account operational state.
+last_login (Timestamp, Optional): Timestamp of last authenticated session.
+created_at (Timestamp): Record creation metadata.
+Relationships: Many to 1 with Bakery; 1 to 1 with NotificationPreference; 1 to Many with StockMovement, ProductionRecord, SalesRecord, UnsoldRecord, LossRecord, ScheduledOrder, and ActivityLog.
+Traceability: Fulfills DR08.
+3. Entity: NotificationPreference
+Description: Stores user configuration choices for system alerts and communication channels.
+Attributes:
+preference_id (PK, UUID): Unique identifier.
+user_id (FK, UUID, Unique, Required): Reference to parent User.
+email_notifications_enabled (Boolean, Default: True): Email alert toggle.
+whatsapp_notifications_enabled (Boolean, Default: False): External messaging toggle.
+in_app_alerts_enabled (Boolean, Default: True): Dashboard notification toggle.
+low_stock_frequency (Enum: Realtime, DailySummary): Alert cadence.
+expiration_frequency (Enum: Realtime, DailySummary): Expiration warning cadence.
+Relationships: 1 to 1 with User.
+Traceability: Fulfills DR09.
+2. Materials & Catalog Domain
+
+
+4. Entity: UnitOfMeasure
+Description: Standardized units used for inventory stock, recipes, and movement quantities.
+Attributes:
+unit_id (PK, UUID): Unique unit identifier.
+name (String, Required): Full unit name (e.g., Kilogram, Gram, Liter, Unit).
+abbreviation (String, Required): Short symbol (e.g., kg, g, L, u).
+unit_type (Enum: Mass, Volume, Count, Required): Physical metric group.
+Relationships: 1 to Many with Ingredient and RecipeIngredient.
+Traceability: Fulfills DR01, DR09.
+5. Entity: IngredientCategory
+Description: Logical classification groupings for organizing raw materials.
+Attributes:
+category_id (PK, UUID): Unique category identifier.
+bakery_id (FK, UUID, Required): Reference to tenant Bakery.
+name (String, Required): Category title (e.g., Flours, Dairy, Sugars).
+description (Text, Optional): Classification notes.
+Relationships: Many to 1 with Bakery; 1 to Many with Ingredient.
+Traceability: Fulfills DR01, DR09.
+6. Entity: Ingredient
+Description: Master raw material catalog item tracked in inventory.
+Attributes:
+ingredient_id (PK, UUID): Unique ingredient identifier.
+bakery_id (FK, UUID, Required): Reference to parent Bakery.
+category_id (FK, UUID, Optional): Reference to IngredientCategory.
+unit_id (FK, UUID, Required): Reference to default UnitOfMeasure.
+name (String, Required): Raw material name.
+current_quantity (Decimal, Required, Default: 0.00): Live stock balance.
+cost_per_unit (Decimal, Required): Current purchasing cost.
+expiration_date (Date, Optional): Expiration date of active batch.
+status (Enum: Active, Inactive, Required): Catalog operational flag.
+created_at, updated_at (Timestamps): Audit tracking metadata.
+Relationships: Many to 1 with Bakery, IngredientCategory, UnitOfMeasure; 1 to 1 with AlertConfiguration; 1 to Many with RecipeIngredient, StockMovement, LossRecord, BarcodeIdentifier, NFCIdentifier.
+Traceability: Fulfills DR01, DR03, DR10a, DR10b.
+7. Entity: Product
+Description: Finished bakery goods offered for sales or production tracking.
+Attributes:
+product_id (PK, UUID): Unique product identifier.
+bakery_id (FK, UUID, Required): Reference to parent Bakery.
+name (String, Required): Product commercial name.
+sku (String, Optional): Stock keeping unit or internal code.
+unit_price (Decimal, Required): Retail selling price.
+status (Enum: Active, Inactive, Required): Catalog status.
+created_at, updated_at (Timestamps): Metadata tracking.
+Relationships: Many to 1 with Bakery; 1 to 1 with Recipe; 1 to Many with ProductionRecord, SalesRecord, UnsoldRecord, LossRecord, ScheduledOrderItem, BarcodeIdentifier.
+Traceability: Fulfills DR06, DR07a, DR10a, DR10b.
+3. Recipe & Production Domain
+
+
+8. Entity: Recipe
+Description: Formulation specifying raw material requirements to manufacture a product.
+Attributes:
+recipe_id (PK, UUID): Unique recipe identifier.
+bakery_id (FK, UUID, Required): Reference to parent Bakery.
+product_id (FK, UUID, Unique, Required): Associated Product.
+name (String, Required): Recipe title.
+target_yield_quantity (Decimal, Required): Standard output batch count.
+instructions (Text, Optional): Step-by-step preparation guidelines.
+created_at, updated_at (Timestamps): Versioning timestamps.
+Relationships: Many to 1 with Bakery; 1 to 1 with Product; 1 to Many with RecipeIngredient.
+Traceability: Fulfills DR06, DR09, DR10b.
+9. Entity: RecipeIngredient
+Description: Junction entity detailing required quantity of a specific ingredient per recipe batch.
+Attributes:
+recipe_ingredient_id (PK, UUID): Unique item identifier.
+recipe_id (FK, UUID, Required): Parent Recipe.
+ingredient_id (FK, UUID, Required): Referenced Ingredient.
+unit_id (FK, UUID, Required): Unit of measure for recipe proportion.
+required_quantity (Decimal, Required): Exact ingredient quantity required.
+Relationships: Many to 1 with Recipe, Ingredient, UnitOfMeasure.
+Traceability: Fulfills DR01, DR06, DR10b.
+10. Entity: ProductionRecord
+Description: Historical log capturing completed product batch manufacturing events.
+Attributes:
+production_id (PK, UUID): Unique production event identifier.
+bakery_id (FK, UUID, Required): Reference to parent Bakery.
+product_id (FK, UUID, Required): Manufactured Product.
+user_id (FK, UUID, Required): Responsible operator.
+produced_quantity (Decimal, Required): Actual quantity produced.
+production_date (Timestamp, Required): Execution date and time.
+expiration_date (Date, Optional): Calculated expiration for finished batch.
+status (Enum: Completed, Cancelled, Required): Event state.
+notes (Text, Optional): Production remarks.
+Relationships: Many to 1 with Bakery, Product, User; 1 to Many with StockMovement (Raw material automated deductions).
+Traceability: Fulfills DR06, DR07a, DR07b, DR10a.
+4. Inventory Ledger & Alert Domain
+
+
+11. Entity: StockMovement
+Description: Immutable transactional ledger recording every inventory quantity change.
+Attributes:
+movement_id (PK, UUID): Unique ledger movement identifier.
+bakery_id (FK, UUID, Required): Reference to parent Bakery.
+ingredient_id (FK, UUID, Required): Affected Ingredient.
+user_id (FK, UUID, Required): Authorizing user.
+production_id (FK, UUID, Optional): Reference to triggering ProductionRecord.
+loss_id (FK, UUID, Optional): Reference to triggering LossRecord.
+movement_type (Enum: StockIn, Consumption, Correction, Loss, Required): Operation type.
+quantity (Decimal, Required): Value change (positive or negative).
+movement_date (Timestamp, Required): Event timestamp.
+note (Text, Optional): Audit justification.
+Relationships: Many to 1 with Bakery, Ingredient, User, ProductionRecord (optional), LossRecord (optional).
+Traceability: Fulfills DR02, DR03, DR07b, DR10a.
+12. Entity: AlertConfiguration
+Description: Operational thresholds defining automated triggers for reorder levels and expiration warnings.
+Attributes:
+alert_config_id (PK, UUID): Unique configuration identifier.
+ingredient_id (FK, UUID, Unique, Required): Target Ingredient.
+minimum_stock_threshold (Decimal, Required): Reorder warning quantity.
+expiration_warning_days (Integer, Required): Days prior to expiration to raise alert.
+is_active (Boolean, Default: True): Operational status.
+Relationships: 1 to 1 with Ingredient.
+Traceability: Fulfills DR05.
+5. Sales & Orders Domain
+
+
+13. Entity: SalesRecord
+Description: Operational Point of Sale transaction entry recording product sales.
+Attributes:
+sale_id (PK, UUID): Unique sale transaction identifier.
+bakery_id (FK, UUID, Required): Reference to parent Bakery.
+product_id (FK, UUID, Required): Sold Product.
+user_id (FK, UUID, Required): Responsible seller.
+quantity_sold (Decimal, Required): Units sold.
+unit_price_at_sale (Decimal, Required): Historical price snapshot.
+total_amount (Decimal, Required): Transaction total (quantity_sold * unit_price_at_sale).
+sale_timestamp (Timestamp, Required): Date and time of sale.
+Relationships: Many to 1 with Bakery, Product, User.
+Traceability: Fulfills DR06, DR07a, DR07b, DR10a.
+14. Entity: ScheduledOrder
+Description: Advance customer orders requiring future production planning and delivery.
+Attributes:
+order_id (PK, UUID): Unique order identifier.
+bakery_id (FK, UUID, Required): Reference to parent Bakery.
+user_id (FK, UUID, Required): User who booked the order.
+client_name (String, Required): Customer identifier.
+client_contact (String, Optional): Phone or email details.
+scheduled_delivery_date (Timestamp, Required): Target delivery time.
+status (Enum: Pending, InProduction, Delivered, Cancelled, Required): Order lifecycle.
+total_estimated (Decimal, Required): Total financial value.
+created_at (Timestamp): Booking timestamp.
+Relationships: Many to 1 with Bakery, User; 1 to Many with ScheduledOrderItem.
+Traceability: Fulfills DR09, DR10b.
+15. Entity: ScheduledOrderItem
+Description: Detail line item specifying products and quantities for a scheduled order.
+Attributes:
+order_item_id (PK, UUID): Unique item identifier.
+order_id (FK, UUID, Required): Parent ScheduledOrder.
+product_id (FK, UUID, Required): Requested Product.
+quantity (Decimal, Required): Product quantity ordered.
+unit_price (Decimal, Required): Quoted price per unit.
+Relationships: Many to 1 with ScheduledOrder, Product.
+Traceability: Fulfills DR09, DR10b.
+6. Losses, Unsold Products & Audit Domain
+
+
+16. Entity: UnsoldRecord
+Description: End-of-day register recording unsold finished goods and their disposition.
+Attributes:
+unsold_id (PK, UUID): Unique register identifier.
+bakery_id (FK, UUID, Required): Reference to parent Bakery.
+product_id (FK, UUID, Required): Unsold Product.
+user_id (FK, UUID, Required): User executing the register.
+quantity_unsold (Decimal, Required): Leftover count.
+date_recorded (Date, Required): Closing date.
+action_taken (Enum: Discarded, Discounted, Donated, Required): Disposition action.
+Relationships: Many to 1 with Bakery, Product, User.
+Traceability: Fulfills DR07a, DR07b, DR10a.
+17. Entity: LossRecord
+Description: Incident register tracking waste, spoiled ingredients, or damaged goods.
+Attributes:
+loss_id (PK, UUID): Unique loss record identifier.
+bakery_id (FK, UUID, Required): Reference to parent Bakery.
+ingredient_id (FK, UUID, Optional): Affected raw material (if applicable).
+product_id (FK, UUID, Optional): Affected finished product (if applicable).
+user_id (FK, UUID, Required): Reporting user.
+quantity_lost (Decimal, Required): Lost quantity.
+loss_reason (Enum: Expired, Damaged, Spilled, QualityDefect, Required): Incident cause.
+cost_impact (Decimal, Required): Calculated financial loss.
+loss_date (Timestamp, Required): Incident timestamp.
+Relationships: Many to 1 with Bakery, User, Ingredient (optional), Product (optional); 1 to Many with StockMovement.
+Traceability: Fulfills DR07a, DR07b, DR10a.
+18. Entity: ActivityLog
+Description: Immutable system audit trail capturing user interactions and system modifications.
+Attributes:
+log_id (PK, UUID): Unique log entry identifier.
+bakery_id (FK, UUID, Required): Reference to parent Bakery.
+user_id (FK, UUID, Required): Performing user.
+action_performed (Enum: CREATE, UPDATE, DELETE, LOGIN, EXPORT, Required): Event type.
+affected_entity (String, Required): Target entity name (e.g., "Ingredient").
+entity_id (UUID, Optional): Target entity primary key reference.
+ip_address (String, Optional): Client network IP.
+details_json (JSON, Optional): Context snapshot of changes.
+timestamp (Timestamp, Required): System timestamp of event.
+Relationships: Many to 1 with Bakery, User.
+Traceability: Fulfills DR08.
+7. Hardware Integration Domain
+
+
+19. Entity: BarcodeIdentifier
+Description: Hardware scanning mapping linking physical barcode values to catalog items.
+Attributes:
+barcode_id (PK, UUID): Unique mapping identifier.
+ingredient_id (FK, UUID, Optional): Linked Ingredient.
+product_id (FK, UUID, Optional): Linked Product.
+barcode_value (String, Unique, Required): Scanned barcode string (EAN/UPC/Code128).
+is_active (Boolean, Default: True): Scanning status.
+Relationships: Many to 1 with Ingredient (optional) or Product (optional).
+Traceability: Fulfills DR09.
+20. Entity: NFCIdentifier
+Description: Hardware tag mapping linking physical NFC tags to raw materials or user credentials.
+Attributes:
+nfc_id (PK, UUID): Unique mapping identifier.
+ingredient_id (FK, UUID, Optional): Linked Ingredient.
+user_id (FK, UUID, Optional): Linked User for rapid hardware authentication.
+nfc_tag_uid (String, Unique, Required): Physical NFC tag hardware UID.
+is_active (Boolean, Default: True): Scanning status.
+Relationships: Many to 1 with Ingredient (optional) or User (optional).
+Traceability: Fulfills DR09
+
+Integrity constraints; 
+
+1. Multi-Tenant & Domain Integrity Constraints
+REQ-DB-INT-01 (Strict Multi-Tenancy Boundary): Every tenant-dependent record (User, Ingredient, Product, Recipe, StockMovement, SalesRecord, ProductionRecord, UnsoldRecord, LossRecord, ScheduledOrder, ActivityLog) must maintain a non-null Foreign Key reference to bakery_id. Cascading operations or orphan creation across tenant boundaries are strictly prohibited.
+REQ-DB-INT-02 (Unique Entity Identifiers): Primary key attributes across all 20 entities must use 128-bit universally unique identifiers (UUIDv4) to guarantee collision-free records across distributed deployments and multi-tenant backups.
+REQ-DB-INT-03 (Unique Natural Keys per Tenant): Within the scope of a single bakery_id, the system shall enforce composite uniqueness constraints on:
+Ingredient.name + bakery_id (Prevents duplicate ingredient entries per bakery).
+Product.sku + bakery_id (Prevents duplicate catalog identifiers per bakery).
+User.username and User.email (Global uniqueness across the platform).
+BarcodeIdentifier.barcode_value and NFCIdentifier.nfc_tag_uid (Global system uniqueness for hardware tags).
+2. Business Logic & Domain Value Constraints
+REQ-DB-INT-04 (Non-Negative Inventory Stock Constraint - DR03): The database shall prevent any StockMovement or manual stock correction from leaving an Ingredient.current_quantity with a negative numeric value ($current\_quantity \ge 0.00$), unless an authorized override flag (is_authorized_exception = True) and a valid user reference are explicitly supplied.
+REQ-DB-INT-05 (Positive Numeric Quantities & Financial Amounts):
+Quantities registered in SalesRecord.quantity_sold, ProductionRecord.produced_quantity, LossRecord.quantity_lost, and UnsoldRecord.quantity_unsold must strictly satisfy $quantity > 0.00$.
+Pricing attributes (Product.unit_price, Ingredient.cost_per_unit, SalesRecord.unit_price_at_sale) must satisfy $amount \ge 0.00$.
+REQ-DB-INT-06 (Date & Timestamp Chronology):
+ProductionRecord.expiration_date must be greater than or equal to ProductionRecord.production_date.
+Ingredient.expiration_date must be greater than or equal to the current registration date.
+ScheduledOrder.scheduled_delivery_date must be set in the future relative to created_at.
+3. Referential Integrity & Cascade Control Constraints
+REQ-DB-INT-07 (Orphan Reference Prevention - DR10b): The database system shall enforce Foreign Key constraints using restrictive delete actions (ON DELETE RESTRICT or ON DELETE PROTECT) on core master records (Ingredient, Product, Recipe, UnitOfMeasure, Bakery). Deleting a master entity referenced by operational history records is strictly blocked by the database engine.
+REQ-DB-INT-08 (Exclusive Target Polymorphism):
+In BarcodeIdentifier and NFCIdentifier, a record must reference either an Ingredient or a Product/User, but never both simultaneously ($ingredient\_id \oplus product\_id$).
+In LossRecord, a waste entry must reference exactly one target: either an Ingredient or a Product.
+4. Security & Audit Integrity Constraints
+REQ-DB-INT-09 (Plain-Text Credential Prohibition - DR08): The User.password_hash attribute shall never store unencrypted or plain-text passwords. The application layer must hash credentials using PBKDF2 with SHA-256 or Argon2 prior to database insertion.
+REQ-DB-INT-10 (Audit Trail Immutability): The ActivityLog and StockMovement tables operate under append-only rules. Database roles assigned to application workers shall be denied UPDATE and DELETE SQL permissions on these ledger entities to ensure untampered operational traceability.
+
+
+
+
+
+Permanent Core Data (Indefinite Lifetime): Tenant configuration, master user records, and core catalog metadata preserved throughout the operational lifecycle of the bakery account.
+Financial & Operational History Tier (5-Year Minimum Legal Retention): Transactional ledgers, sales records, losses, and production batch logs required for business analytics, financial reporting, and tax/audit compliance.
+Transient Operational Data (Short-Term Retention): Real-time hardware tags, scheduled orders once completed/fulfilled, and active threshold configurations that expire upon system resolution.
+Security & System Audit Logs (12-Month Rolling Retention): Detailed activity logs, user logins, and administrative modification trails preserved for operational security reviews.
+
+DR01. The Crumb system shall persist each ingredient with a unique identifier, name, current quantity, unit of measure, expiration date, category, status, and timestamps.
+DR02. The Crumb system shall persist every stock movement with a unique identifier, ingredient reference, movement type, quantity, date, responsible user, and optional note.
+DR03. The Crumb system shall prevent a stock-consumption or manual-correction operation from leaving an ingredient with a negative quantity unless an authorized exception is explicitly recorded.
+DR04. The Crumb system shall persist each bakery profile with a unique identifier, name, address, contact information, and update metadata.
+DR05. The Crumb system shall persist the low-stock threshold and expiration-alert configuration associated with each ingredient or bakery configuration.
+DR06. The Crumb system shall persist daily production and sales records with the product, quantity, date, and responsible user.
+DR07a. The Crumb system shall persist unsold-product and loss records with traceable references to the related production, sales, ingredient, or product records.
+DR07b. The Crumb system shall maintain the traceability of each unsold-product and loss record even if the related production, sales, ingredient, or product record is later modified.
+DR08. The Crumb system shall persist user accounts, roles, authorization data, and activity-log entries while preventing passwords from being stored in plain text.
+DR09. The Crumb system should persist scheduled orders, notification preferences, ingredient categories, and external identifiers such as barcodes or NFC tags.
+DR10a. The Crumb system shall preserve historical operational records after related catalog records are deactivated.
+DR10b. The Crumb system shall prevent orphan references between related entities.
+Proposed core entities and relationships: Bakery, User, Ingredient, UnitOfMeasure, IngredientCategory, StockMovement, AlertConfiguration, Product, ProductionRecord, SalesRecord, UnsoldRecord, LossRecord, ScheduledOrder, ScheduledOrderItem, NotificationPreference, ActivityLog, BarcodeIdentifier, and NFCIdentifier. One Bakery has many Users, Ingredients, Products, and operational records. One Ingredient has many StockMovements and may belong to one IngredientCategory. One ProductionRecord and one SalesRecord reference one Product. One ScheduledOrder has many ScheduledOrderItems.
+
+
 # 3. Link video: https://canva.link/0hqb3htiih4x3bx
 
 **Proposed core entities and relationships:** Bakery, User, Ingredient, UnitOfMeasure, IngredientCategory, StockMovement, AlertConfiguration, Product, ProductionRecord, SalesRecord, UnsoldRecord, LossRecord, ScheduledOrder, ScheduledOrderItem, NotificationPreference, ActivityLog, BarcodeIdentifier, and NFCIdentifier. One Bakery has many Users, Ingredients, Products, and operational records. One Ingredient has many StockMovements and may belong to one IngredientCategory. One ProductionRecord and one SalesRecord reference one Product. One ScheduledOrder has many ScheduledOrderItems.
