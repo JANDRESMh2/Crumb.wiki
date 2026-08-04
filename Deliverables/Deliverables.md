@@ -142,6 +142,8 @@ Each requirement uses SHALL for mandatory functionality, SHOULD for recommended 
 
 # 3. Link video: https://canva.link/0hqb3htiih4x3bx
 
+# 4. Document Link: https://docs.google.com/document/d/1x63MDxlwIHS83-htHFItihAIOuoU99BDtHPsGL6RofA/edit?usp=sharing
+
 
 
 **Proposed core entities and relationships:** Bakery, User, Ingredient, UnitOfMeasure, IngredientCategory, StockMovement, AlertConfiguration, Product, ProductionRecord, SalesRecord, UnsoldRecord, LossRecord, ScheduledOrder, ScheduledOrderItem, NotificationPreference, ActivityLog, BarcodeIdentifier, and NFCIdentifier. One Bakery has many Users, Ingredients, Products, and operational records. One Ingredient has many StockMovements and may belong to one IngredientCategory. One ProductionRecord and one SalesRecord reference one Product. One ScheduledOrder has many ScheduledOrderItems.
