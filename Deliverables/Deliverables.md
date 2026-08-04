@@ -58,3 +58,85 @@ The team must confirm the final user roles, permissions, preferred interface lan
 - Criticality of the application: Crumb is a business-support tool; it is not a safety-critical or life-critical system.
 - Safety and security considerations: Personal and business data must only be accessible to authenticated and authorized users; passwords must never be stored in plain text.
 - Physical/mental considerations: Crumb will be used in an active bakery environment, where staff may have flour- or dough-covered hands, work near heat sources, remain standing, or move frequently between stations. The interface should therefore prioritize large touch targets and minimal typing, though this has not yet been validated with real bakery staff and is identified as a design risk to test during development.
+
+# 2. Specific requirements
+
+Each requirement uses SHALL for mandatory functionality, SHOULD for recommended functionality, COULD for desirable functionality, and WON'T for functionality excluded from the current version. Functional requirements FR01–FR38 correspond to the prioritised and specified requirements published in the project's GitHub Wiki.
+
+## 2.1. Functions
+
+| ID | Requirement | Priority |
+|---|---|---|
+| FR01 | The Crumb system shall provide the bakery administrator with the ability to register a new ingredient, including its name, quantity, unit of measure, and expiration date, within 3 seconds. | Must |
+| FR02 | The Crumb system shall provide the bakery administrator with the ability to select the unit of measure (kilograms, grams, units, or liters) for each ingredient at the moment of registration, within 2 seconds. | Must |
+| FR03 | The Crumb system shall provide the bakery administrator with the ability to edit the data of an existing ingredient within 3 seconds. | Must |
+| FR04 | The Crumb system shall provide the bakery administrator with the ability to delete an existing ingredient from the inventory within 2 seconds. | Must |
+| FR05 | The Crumb system shall provide the bakery administrator with the ability to view all the ingredients currently registered in the inventory within 3 seconds. | Must |
+| FR06 | While an ingredient's expiration date is within the configured alert threshold, the Crumb system shall display an expiration alert to the bakery administrator within 2 seconds. | Must |
+| FR07 | The Crumb system shall provide the bakery administrator with the ability to register a stock-in movement (ingredient purchase) within 3 seconds. | Must |
+| FR08 | The Crumb system shall provide the bakery administrator with the ability to register the consumption of an ingredient within 3 seconds. | Must |
+| FR09 | The Crumb system shall provide the bakery administrator with the ability to register the bakery's business profile information (name, address, contact data) during initial setup, in which at least the bakery name and address are required to complete the setup. | Must |
+| FR10 | The Crumb system shall provide the bakery administrator with the ability to configure the low-stock threshold for each ingredient, in values greater than zero. | Must |
+| FR11 | While an ingredient's quantity is below its configured low-stock threshold, the Crumb system shall display a low-stock alert to the bakery administrator within 2 seconds. | Must |
+| FR12 | The Crumb system shall provide the bakery administrator with the ability to register the daily production of baked products within 3 seconds. | Must |
+| FR13 | The Crumb system shall provide the bakery administrator with the ability to register the daily sales of baked products within 3 seconds. | Must |
+| FR14 | As soon as the daily sales are registered, the Crumb system shall calculate the quantity of unsold products for that day within 2 seconds. | Must |
+| FR15 | The Crumb system shall be able to import from an Excel/spreadsheet file all the ingredient records it contains within 10 seconds. | Must |
+| FR16 | The Crumb system shall be able to export towards an Excel or PDF file the inventory report within 10 seconds. | Must |
+| FR17 | The Crumb system should be able to import from a barcode scanner the ingredient's identification data during registration within 2 seconds. | Should |
+| FR18 | As soon as a barcode is scanned, the Crumb system should auto-fill the ingredient's registration fields within 2 seconds. | Should |
+| FR19 | The Crumb system should provide the bakery administrator with the ability to register an ingredient by taking a photo, using AI-powered recognition to identify it, within 5 seconds. | Should |
+| FR20 | After an ingredient photo is recognized, the Crumb system should provide the bakery administrator with the ability to confirm or retake the photo before completing the registration within 2 seconds. | Should |
+| FR21 | While importing an Excel/spreadsheet file, the Crumb system should validate each record, flagging any record with missing or invalid fields, within 5 seconds per file. | Should |
+| FR22 | The Crumb system should provide the bakery administrator with the ability to search an ingredient or product by name within 2 seconds. | Should |
+| FR23 | The Crumb system should provide the bakery administrator with the ability to manually correct the quantity of an ingredient in the inventory, logging the change with date, user, and reason, within 3 seconds. | Should |
+| FR24 | The Crumb system should provide the bakery administrator with the ability to filter the ingredients between a start date and an end expiration date within 2 seconds. | Should |
+| FR25 | The Crumb system should provide the bakery administrator with the ability to view the history of all the production and sales records within 3 seconds. | Should |
+| FR26 | The Crumb system should provide the bakery administrator with the ability to view a loss report of expired ingredients and overproduced items within 3 seconds. | Should |
+| FR27 | As soon as the business day ends, the Crumb system should generate an automatic daily closing summary within 5 seconds. | Should |
+| FR28 | The Crumb system should record each action performed by the bakery administrator in an activity log, including the date, time, and type of action performed, within 1 second of the action. | Should |
+| FR29 | The Crumb system should provide the bakery administrator with the ability to configure the notification preferences for each alert type available in the system, within 2 seconds. | Should |
+| FR30 | The Crumb system should provide the bakery administrator with the ability to edit the bakery's business profile information within 3 seconds. | Should |
+| FR31 | The Crumb system should provide the bakery administrator with the ability to register a user account and subsequently authenticate with it, within 3 seconds. | Should |
+| FR32 | The Crumb system should provide the bakery administrator with the ability to recover the account password within 3 seconds. | Should |
+| FR33 | The Crumb system could provide the bakery administrator with the ability to view a dashboard summarizing the bakery's key inventory and sales indicators within 3 seconds. | Could |
+| FR34 | The Crumb system could provide the bakery administrator with the ability to schedule a future order of ingredients at least 24 hours in advance. | Could |
+| FR35 | The Crumb system could provide the bakery administrator with the ability to categorize each ingredient by type, using a predefined list of categories, within 2 seconds. | Could |
+| FR36 | The Crumb system could provide the bakery administrator with the ability to view sales analytics identifying the best-selling products within a selected period. | Could |
+| FR37 | The Crumb system won't be able to integrate towards WhatsApp all the low-stock and expiration notifications, in this version of the project. | Won't (now) |
+| FR38 | The Crumb system won't be able to identify from NFC stickers each ingredient's data, in this version of the project. | Won't (now) |
+
+## 2.2. Usability requirements
+
+| ID | Requirement | Priority |
+|---|---|---|
+| UR01 | The Crumb system should enable at least 80% of representative bakery administrators, after a five-minute guided introduction, to register a new ingredient without assistance within two minutes. | Should |
+| UR02a | The Crumb system shall display each validation error next to the field that caused the error. | Must |
+| UR02b | The Crumb system shall preserve all valid values already entered when a validation error occurs. | Must |
+| UR03 | The Crumb system should provide usable layouts at viewport widths from 360 pixels to 1440 pixels without horizontal scrolling for primary workflows. | Should |
+| UR04 | The Crumb system should allow an authenticated bakery administrator to reach the current inventory from the dashboard in no more than two navigation actions. | Should |
+| UR05 | The Crumb system shall communicate alert severity and validation state using at least two distinct visual indicators (e.g., color and icon, or color and text label). | Must |
+| UR06 | The Crumb system should allow all primary form controls to be reached and operated using a keyboard. | Should |
+| UR07 | The Crumb system should use consistent terminology for ingredients, stock movements, production, sales, and losses across all screens and reports. | Should |
+| UR08 | As soon as an operation succeeds or fails, the Crumb system shall display a visible confirmation or error message within 1 second. | Must |
+| UR09 | The Crumb system should allow a user to cancel a destructive operation before data is permanently removed. | Should |
+| UR10 | The Crumb system should enable at least 80% of representative users, during a usability test, to complete ingredient registration, stock consumption, daily production, and daily sales tasks without critical errors. | Should |
+
+## 2.3. Logical database requirements
+
+| ID | Requirement | Priority |
+|---|---|---|
+| DR01 | The Crumb system shall persist each ingredient with a unique identifier, name, current quantity, unit of measure, expiration date, category, status, and timestamps. | Must |
+| DR02 | The Crumb system shall persist every stock movement with a unique identifier, ingredient reference, movement type, quantity, date, responsible user, and optional note. | Must |
+| DR03 | The Crumb system shall prevent a stock-consumption or manual-correction operation from leaving an ingredient with a negative quantity unless an authorized exception is explicitly recorded. | Must |
+| DR04 | The Crumb system shall persist each bakery profile with a unique identifier, name, address, contact information, and update metadata. | Must |
+| DR05 | The Crumb system shall persist the low-stock threshold and expiration-alert configuration associated with each ingredient or bakery configuration. | Must |
+| DR06 | The Crumb system shall persist daily production and sales records with the product, quantity, date, and responsible user. | Must |
+| DR07a | The Crumb system shall persist unsold-product and loss records with traceable references to the related production, sales, ingredient, or product records. | Must |
+| DR07b | The Crumb system shall maintain the traceability of each unsold-product and loss record even if the related production, sales, ingredient, or product record is later modified. | Must |
+| DR08 | The Crumb system shall persist user accounts, roles, authorization data, and activity-log entries while preventing passwords from being stored in plain text. | Must |
+| DR09 | The Crumb system should persist scheduled orders, notification preferences, ingredient categories, and external identifiers such as barcodes or NFC tags. | Should |
+| DR10a | The Crumb system shall preserve historical operational records after related catalog records are deactivated. | Must |
+| DR10b | The Crumb system shall prevent orphan references between related entities. | Must |
+
+**Proposed core entities and relationships:** Bakery, User, Ingredient, UnitOfMeasure, IngredientCategory, StockMovement, AlertConfiguration, Product, ProductionRecord, SalesRecord, UnsoldRecord, LossRecord, ScheduledOrder, ScheduledOrderItem, NotificationPreference, ActivityLog, BarcodeIdentifier, and NFCIdentifier. One Bakery has many Users, Ingredients, Products, and operational records. One Ingredient has many StockMovements and may belong to one IngredientCategory. One ProductionRecord and one SalesRecord reference one Product. One ScheduledOrder has many ScheduledOrderItems.
