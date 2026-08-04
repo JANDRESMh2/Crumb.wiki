@@ -139,4 +139,9 @@ Each requirement uses SHALL for mandatory functionality, SHOULD for recommended 
 | DR10a | The Crumb system shall preserve historical operational records after related catalog records are deactivated. | Must |
 | DR10b | The Crumb system shall prevent orphan references between related entities. | Must |
 
+
+# 2. Link video: https://canva.link/0hqb3htiih4x3bx
+
+
+
 **Proposed core entities and relationships:** Bakery, User, Ingredient, UnitOfMeasure, IngredientCategory, StockMovement, AlertConfiguration, Product, ProductionRecord, SalesRecord, UnsoldRecord, LossRecord, ScheduledOrder, ScheduledOrderItem, NotificationPreference, ActivityLog, BarcodeIdentifier, and NFCIdentifier. One Bakery has many Users, Ingredients, Products, and operational records. One Ingredient has many StockMovements and may belong to one IngredientCategory. One ProductionRecord and one SalesRecord reference one Product. One ScheduledOrder has many ScheduledOrderItems.
