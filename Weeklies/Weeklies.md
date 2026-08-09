@@ -26,3 +26,12 @@
 | Jose Andres Mendoza | Completed and structured section 2.3 (Logical Database Requirements) under the ISO/IEC/IEEE 29148:2011 standard for Crumb, including all 20 domain entities across informational types, frequency of use,  access capabilities, entity relationships, integrity constraints, and data retention policies.| None | Start writing the next project requirements sections and begin implementing the database schema.|
 | Juan Manuel Ramirez Wilches |Created and revised the script for the video of the first deliverable in order for it to meet the requirements, and also divided each part for it to adapt to the necessities of the group.<br> Picked the functional requirements that I will be working on for each sprint, accomplishing the plan for the week that was raised last week.<br> Made sure the deliverable 1 Word document accomplished the requirements|Main difficulty was getting the information of the video to fit the time constraints. | Work on Functional Requirement 03 (ingredient editing) and Functional Requirement 04 (ingredient deletion), as assigned to me according to the requirements division established this week. |
 
+## Weekly Report (05/08 - 11/08)
+
+| Team Member | 1. Tasks Completed Last Week | 2. Problems or Blockers | 3. Plan for This Week |
+|---|---|---|---|
+| Isabella Hernández Posada | • Reviewed the full requirements and prioritization kit shared by the professor in Teams and discussed it with the team.<br>• Led team decision-making on how to break down and take ownership of the requirements the team could realistically deliver.<br>• Helped organize the backlog, identifying missing sprint assignments and missing responsible members for several requirements, and delegated this organization work to teammates to keep the distribution fair.<br>• Reviewed the professor's pitch kit shared in Teams and discussed improvements needed before Tuesday's presentation.<br>• Set up the team's weekly meeting to track outstanding improvements and details. | • No major blockers this week; the main issue identified was that the team is doing the work but not consistently documenting/showing evidence of it on GitHub. This is being actively addressed. | • Present the project's current progress.<br>• Continue working with the team on the improvements identified this week.<br>• Follow the professor's feedback to keep the project on track and viable. |
+| Isabela Ruiz de la Ossa | | | |
+| Jose Andres Mendoza | | | |
+| Juan Manuel Ramirez Wilches | | | |
+
