@@ -11,3 +11,17 @@ Our value proposition is to provide small bakeries with a simple, accessible, an
 Currently, Crumb is in its initial stage of development. We already have the product vision, the team and its roles, a GitHub repository, and 38 prioritized and specified functional requirements. At this moment, the team is working on eight functional requirements for the first sprint, which will serve as the foundation for building the first functional increment of the application using Python and Django.
 
 In summary, Crumb aims to transform scattered records into clear and useful information, enabling small bakeries to make better decisions every day.
+
+## 2. Elevator pitch (10/08/2026)
+
+Do you know how much it costs a bakery to not realize in time that an ingredient is about to expire, or that they're running out of flour in the middle of a production run?
+
+We are Isabella Hernández, Isabela Ruiz, José Andrés Mendoza, and Juan Manuel Ramírez, and we're building Crumb, a web application for small bakeries.
+
+Today, many bakeries track their inventory in notebooks, spreadsheets, or generic programs like Alegra or Siigo, built for invoicing and sales — not for the real day-to-day of a bakery: expiration dates, daily production, waste. Without that visibility, they end up buying more than they need, throwing away expired ingredients, or running out of exactly what they need when they need it most.
+
+Crumb brings all of that together in one place: ingredient registration with quantity and expiration date, alerts when something is about to expire or run low, purchase, production, and daily sales tracking, and the full history of the operation.
+
+With that information centralized, a bakery doesn't just stop losing money from lack of visibility — it can also use its own history to anticipate losses and make better decisions, instead of operating blind.
+
+Now we'll show you the first functional increment of Crumb.
