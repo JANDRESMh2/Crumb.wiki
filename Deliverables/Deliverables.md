@@ -1,3 +1,4 @@
+<details>
 <summary><b>Deliverable 1 – Crumb (Project Definition)</b></summary>
 
 # 1. Introduction
@@ -513,4 +514,4 @@ Proposed core entities and relationships: Bakery, User, Ingredient, UnitOfMeasur
 
 # 3. Link video: https://canva.link/0hqb3htiih4x3bx
 
-
+<details>
