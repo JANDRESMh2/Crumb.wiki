@@ -493,18 +493,6 @@ Financial & Operational History Tier (5-Year Minimum Legal Retention): Transacti
 Transient Operational Data (Short-Term Retention): Real-time hardware tags, scheduled orders once completed/fulfilled, and active threshold configurations that expire upon system resolution.
 Security & System Audit Logs (12-Month Rolling Retention): Detailed activity logs, user logins, and administrative modification trails preserved for operational security reviews.
 
-DR01. The Crumb system shall persist each ingredient with a unique identifier, name, current quantity, unit of measure, expiration date, category, status, and timestamps.
-DR02. The Crumb system shall persist every stock movement with a unique identifier, ingredient reference, movement type, quantity, date, responsible user, and optional note.
-DR03. The Crumb system shall prevent a stock-consumption or manual-correction operation from leaving an ingredient with a negative quantity unless an authorized exception is explicitly recorded.
-DR04. The Crumb system shall persist each bakery profile with a unique identifier, name, address, contact information, and update metadata.
-DR05. The Crumb system shall persist the low-stock threshold and expiration-alert configuration associated with each ingredient or bakery configuration.
-DR06. The Crumb system shall persist daily production and sales records with the product, quantity, date, and responsible user.
-DR07a. The Crumb system shall persist unsold-product and loss records with traceable references to the related production, sales, ingredient, or product records.
-DR07b. The Crumb system shall maintain the traceability of each unsold-product and loss record even if the related production, sales, ingredient, or product record is later modified.
-DR08. The Crumb system shall persist user accounts, roles, authorization data, and activity-log entries while preventing passwords from being stored in plain text.
-DR09. The Crumb system should persist scheduled orders, notification preferences, ingredient categories, and external identifiers such as barcodes or NFC tags.
-DR10a. The Crumb system shall preserve historical operational records after related catalog records are deactivated.
-DR10b. The Crumb system shall prevent orphan references between related entities.
 Proposed core entities and relationships: Bakery, User, Ingredient, UnitOfMeasure, IngredientCategory, StockMovement, AlertConfiguration, Product, ProductionRecord, SalesRecord, UnsoldRecord, LossRecord, ScheduledOrder, ScheduledOrderItem, NotificationPreference, ActivityLog, BarcodeIdentifier, and NFCIdentifier. One Bakery has many Users, Ingredients, Products, and operational records. One Ingredient has many StockMovements and may belong to one IngredientCategory. One ProductionRecord and one SalesRecord reference one Product. One ScheduledOrder has many ScheduledOrderItems.
 
 
