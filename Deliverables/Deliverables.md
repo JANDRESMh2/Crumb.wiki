@@ -1,5 +1,4 @@
-<details>
-<summary><b>Deliverable 1 – Crumb (Project Definition)</b></summary>
+Deliverable 1 – Crumb (Project Definition)
 
 # 1. Introduction
 
