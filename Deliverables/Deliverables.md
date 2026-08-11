@@ -81,10 +81,11 @@ Each requirement uses SHALL for mandatory functionality, SHOULD for recommended 
 | FR10 | The Crumb system shall provide the bakery administrator with the ability to configure the low-stock threshold for each ingredient, accepting only numeric values greater than zero. | Must |
 | FR11 | While an ingredient's quantity is below its configured low-stock threshold, the Crumb system shall display a low-stock alert to the bakery administrator within 2 seconds. | Must |
 | FR12 | The Crumb system shall provide the bakery administrator with the ability to register the daily production of baked products within 3 seconds. | Must |
-| FR13 | The Crumb system shall provide the bakery administrator with the ability to register the daily sales of baked products within 3 seconds. | Must |
+| FR13 | The Crumb system shall provide the bakery administrator with the ability to register the daily sales of baked products within 3 seconds. | Must|
 | FR14 | As soon as the daily sales are registered, the Crumb system shall calculate the quantity of unsold products for that day within 2 seconds. | Must |
 | FR15 | The Crumb system shall be able to import from an Excel/spreadsheet file all the ingredient records it contains within 10 seconds. | Must |
-| FR16 | The Crumb system shall be able to export towards an Excel or PDF file the inventory report within 10 seconds. | Must |
+| FR16a | The Crumb system shall be able to export towards an Excel file the inventory report within 10 seconds. | Must |
+| FR16b | The Crumb system shall be able to export towards a PDF file the inventory report within 10 seconds. | Must |
 | FR17 | The Crumb system should be able to import from a barcode scanner the ingredient's identification data during registration within 2 seconds. | Should |
 | FR18 | As soon as a barcode is scanned, the Crumb system should auto-fill the ingredient's registration fields within 2 seconds. | Should |
 | FR19 | The Crumb system should provide the bakery administrator with the ability to register an ingredient by taking a photo, using AI-powered recognition to identify it, within 5 seconds. | Should |
@@ -99,7 +100,8 @@ Each requirement uses SHALL for mandatory functionality, SHOULD for recommended 
 | FR28 | The Crumb system should record each action performed by the bakery administrator in an activity log, including the date, time, and type of action performed, within 1 second of the action. | Should |
 | FR29 | The Crumb system should provide the bakery administrator with the ability to configure the notification preferences for each alert type available in the system, within 2 seconds. | Should |
 | FR30 | The Crumb system should provide the bakery administrator with the ability to edit the bakery's business profile information within 3 seconds. | Should |
-| FR31 | The Crumb system should provide the bakery administrator with the ability to register a user account and subsequently authenticate with it, within 3 seconds. | Should |
+| FR31a | The Crumb system should provide the bakery administrator with the ability to register a user account within 3 seconds. | Should |
+| FR31b | The Crumb system should provide the bakery administrator with the ability to authenticate using the registered account within 3 seconds. | Should |
 | FR32 | The Crumb system should provide the bakery administrator with the ability to recover the account password within 3 seconds. | Should |
 | FR33 | The Crumb system could provide the bakery administrator with the ability to view a dashboard summarizing the bakery's key inventory and sales indicators within 3 seconds. | Could |
 | FR34 | The Crumb system could provide the bakery administrator with the ability to schedule a future order of ingredients at least 24 hours in advance. | Could |
