@@ -489,9 +489,6 @@ REQ-DB-INT-09 (Plain-Text Credential Prohibition - DR08): The User.password_hash
 REQ-DB-INT-10 (Audit Trail Immutability): The ActivityLog and StockMovement tables operate under append-only rules. Database roles assigned to application workers shall be denied UPDATE and DELETE SQL permissions on these ledger entities to ensure untampered operational traceability.
 
 
-
-
-
 Permanent Core Data (Indefinite Lifetime): Tenant configuration, master user records, and core catalog metadata preserved throughout the operational lifecycle of the bakery account.
 Financial & Operational History Tier (5-Year Minimum Legal Retention): Transactional ledgers, sales records, losses, and production batch logs required for business analytics, financial reporting, and tax/audit compliance.
 Transient Operational Data (Short-Term Retention): Real-time hardware tags, scheduled orders once completed/fulfilled, and active threshold configurations that expire upon system resolution.
@@ -514,4 +511,3 @@ Proposed core entities and relationships: Bakery, User, Ingredient, UnitOfMeasur
 
 # 3. Link video: https://canva.link/0hqb3htiih4x3bx
 
-<details>
