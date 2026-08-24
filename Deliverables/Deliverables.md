@@ -501,18 +501,26 @@ Proposed core entities and relationships: Bakery, User, Ingredient, UnitOfMeasur
 # Deliverable 2: Solution design + Functionality preview
 
 # 1. Architecture & Data
+content
 
 ## 1.1. Deployment Diagram
+content
 
 ## 1.2. Component Diagram
+content
 
 ## 1.3. Data Model
+content
 
 # 2. Mockups
+content
 
 # 3. Repository
+content
 
 # 4. Video
+content
 
 # 5. Project management
+content
 
