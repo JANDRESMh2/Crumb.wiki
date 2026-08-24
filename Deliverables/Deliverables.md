@@ -498,7 +498,7 @@ Proposed core entities and relationships: Bakery, User, Ingredient, UnitOfMeasur
 
 # 3. Link video: https://canva.link/0hqb3htiih4x3bx
 
-<summary><b>Deliverable 2 – Crumb (Solution Design + Functionality Preview)</b></summary>
+# Deliverable 2: Solution design + Functionality preview
 
 # 1. Architecture & Data
 
