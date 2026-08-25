@@ -99,3 +99,7 @@
 | FR36 | The Crumb system **could provide** the bakery administrator with the ability to view sales analytics identifying the best-selling products within a selected period. | Could |
 | FR37 | The Crumb system **won't be able to integrate** towards WhatsApp all the low-stock and expiration notifications, in this version of the project. | Won't (now) |
 | FR38 | The Crumb system **won't be able to identify** from NFC stickers each ingredient's data, in this version of the project. | Won't (now) |
+
+
+
+<img width="1133" height="367" alt="image" src="https://github.com/user-attachments/assets/b5d5061b-04a3-475e-9cdd-12f8ea977744" />
