@@ -101,9 +101,10 @@
 | FR38 | The Crumb system **won't be able to identify** from NFC stickers each ingredient's data, in this version of the project. | Won't (now) |
 
 
+## Component Diagram
+<img width="876" height="271" alt="image" src="https://github.com/user-attachments/assets/a1c6194c-e524-4a04-b033-1230a852998d" />
 
-<img width="1133" height="367" alt="image" src="https://github.com/user-attachments/assets/b5d5061b-04a3-475e-9cdd-12f8ea977744" />
-
+## Data Model / Relational Diagram
 <img width="1536" height="844" alt="image" src="https://github.com/user-attachments/assets/cdcc8faa-e142-48d1-ae23-67272f00d8b8" />
 
-
+## Deployment Diagram
