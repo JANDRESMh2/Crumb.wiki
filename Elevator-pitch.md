@@ -25,3 +25,5 @@ Crumb brings all of that together in one place: ingredient registration with qua
 With that information centralized, a bakery doesn't just stop losing money from lack of visibility — it can also use its own history to anticipate losses and make better decisions, instead of operating blind.
 
 Now we'll show you the first functional increment of Crumb.
+
+## 3. Elevator pitch (01/09/2026)
