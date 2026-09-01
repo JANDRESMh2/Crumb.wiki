@@ -501,13 +501,49 @@ Proposed core entities and relationships: Bakery, User, Ingredient, UnitOfMeasur
 # Deliverable 2: Solution design + Functionality preview
 
 # 1. Architecture & Data
-content
+
+Crumb is a web application built with Python and Django, following Django's MVT
+organization with an additional layered separation of concerns. Every feature
+travels the same path: `models.py` holds the data and the constraints the
+database itself enforces, `forms.py` validates user input, `services.py` holds
+the business rules inside atomic transactions, `views.py` is a thin HTTP layer,
+and the templates render the result. Keeping the rules in `services.py` is what
+allowed four requirements built by three different people to be merged during
+Sprint 2 without rewriting each other's code.
+
+The system currently serves a single bakery per deployment, because user
+accounts (FR31) are not implemented yet. `get_current_bakery()` is the single
+point that will change once authentication exists.
 
 ## 1.1. Deployment Diagram
 <img width="876" height="433" alt="image" src="https://github.com/user-attachments/assets/137e2e6f-bb59-453d-b1c5-ddab6d8550b1" />
 
+The bakery administrator reaches Crumb from a browser, either on a computer or
+on a tablet, over HTTPS. A USB or Bluetooth barcode scanner is attached to the
+computer as a peripheral: it behaves as a keyboard, so it needs no driver and
+feeds the barcode field during ingredient registration (FR17).
+
+The application is deployed on a Linux server (Ubuntu 22.04 LTS) running
+Python 3.14, with Django 6.0.7 as the framework and Gunicorn and WhiteNoise
+planned for production. The database is SQLite 3, stored as a file next to the
+project, so there is no separate database server. Crumb does not consume any
+external service in this version: FR19 (AI photo recognition) would add one and
+is not built, and FR37 (WhatsApp) and FR38 (NFC) are Won't Have.
+
 ## 1.2. Component Diagram
 <img width="876" height="271" alt="image" src="https://github.com/user-attachments/assets/a1c6194c-e524-4a04-b033-1230a852998d" />
+
+Crumb has two components of its own, matching the two Django applications:
+`inventory`, which owns ingredients, units of measure, stock movements, alerts
+and barcodes, and `bakery`, which owns the business profile. `inventory`
+depends on `bakery`, because every ingredient belongs to a bakery.
+
+Each circle is an interface the component provides, named exactly as the
+functionality appears in the Requirements Prioritisation table, and the badge
+next to it is the requirement it implements. Sprint 1 interfaces are drawn
+above the component and Sprint 2 interfaces below it. Interfaces drawn with a
+dashed circle and a grey badge are committed for Sprint 2 but not built yet.
+
 
 ## 1.3. Data Model
 <img src="https://github.com/user-attachments/assets/451a254e-7c5b-4b36-88fc-b833a50eab6d" alt="Crumb_Data_Model" style="max-width:100%; height:auto;">
