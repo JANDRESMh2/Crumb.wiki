@@ -501,114 +501,32 @@ Proposed core entities and relationships: Bakery, User, Ingredient, UnitOfMeasur
 # Deliverable 2: Solution design + Functionality preview
 
 # 1. Architecture & Data
-Crumb is a web application built with Python and Django, following Django's MVT
-organization with an additional layered separation of concerns. Every feature
-travels the same path: `models.py` holds the data and the constraints the
-database itself enforces, `forms.py` validates user input, `services.py` holds
-the business rules inside atomic transactions, `views.py` is a thin HTTP layer,
-and the templates render the result. Keeping the rules in `services.py` is what
-allowed four requirements built by three different people to be merged during
-Sprint 2 without rewriting each other's code.
-
-The system currently serves a single bakery per deployment, because user
-accounts (FR31) are not implemented yet. `get_current_bakery()` is the single
-point that will change once authentication exists.
+content
 
 ## 1.1. Deployment Diagram
 <img width="876" height="433" alt="image" src="https://github.com/user-attachments/assets/137e2e6f-bb59-453d-b1c5-ddab6d8550b1" />
 
-The bakery administrator reaches Crumb from a browser, either on a computer or
-on a tablet, over HTTPS. A USB or Bluetooth barcode scanner is attached to the
-computer as a peripheral: it behaves as a keyboard, so it needs no driver and
-feeds the barcode field during ingredient registration (FR17).
-
-The application is deployed on a Linux server (Ubuntu 22.04 LTS) running
-Python 3.14, with Django 6.0.7 as the framework and Gunicorn and WhiteNoise
-planned for production. The database is SQLite 3, stored as a file next to the
-project, so there is no separate database server. Crumb does not consume any
-external service in this version: FR19 (AI photo recognition) would add one and
-is not built, and FR37 (WhatsApp) and FR38 (NFC) are Won't Have.
-
-
 ## 1.2. Component Diagram
 <img width="876" height="271" alt="image" src="https://github.com/user-attachments/assets/a1c6194c-e524-4a04-b033-1230a852998d" />
-
-Crumb has two components of its own, matching the two Django applications:
-`inventory`, which owns ingredients, units of measure, stock movements, alerts
-and barcodes, and `bakery`, which owns the business profile. `inventory`
-depends on `bakery`, because every ingredient belongs to a bakery.
-
-Each circle is an interface the component provides, named exactly as the
-functionality appears in the Requirements Prioritisation table, and the badge
-next to it is the requirement it implements. Sprint 1 interfaces are drawn
-above the component and Sprint 2 interfaces below it. Interfaces drawn with a
-dashed circle and a grey badge are committed for Sprint 2 but not built yet.
 
 ## 1.3. Data Model
 <img width="1672" height="941" alt="Crumb_Data_Model" src="https://github.com/user-attachments/assets/451a254e-7c5b-4b36-88fc-b833a50eab6d" />
 
-| Entity | Purpose | Key relationships |
-|---|---|---|
-| Bakery | The bakery's business profile: name and address are required; phone, email and tax id are optional | One bakery has many ingredients and many stock movements |
-| UnitOfMeasure | The four units the system accepts (kg, g, units, liters), seeded by a data migration and enforced by a database constraint | One unit is used by many ingredients |
-| Ingredient | A raw material with its current quantity and expiration date; deletion is a soft delete through `is_active` | Belongs to one bakery and one unit |
-| AlertConfiguration | The per-ingredient thresholds that drive the alerts: minimum stock and expiration warning days | One configuration per ingredient |
-| StockMovement | Every change of stock, typed as stock-in, consumption, correction or loss, with its quantity, date and note | Belongs to one bakery and one ingredient |
-| BarcodeIdentifier | The barcode linked to an ingredient during registration; the value is unique across the system | One ingredient can have several barcodes |
-
-Identifiers are UUIDs rather than sequential integers, so records can be created
-without exposing how many exist. Data integrity is enforced at the database
-level, not only in the forms: an ingredient's quantity cannot go negative, a
-stock movement's quantity must be greater than zero, an ingredient name is
-unique per bakery, and a unit of measure must be one of the four supported ones.
-
 # 2. Mockups
-content
+<img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/cc5ec8c3-902d-48a2-9090-1e41b51b39fd" />
+<img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/954c8310-1bcb-4205-917e-c830cbec6fdf" />
+<img width="1440" height="1114" alt="image" src="https://github.com/user-attachments/assets/4cd79710-b81f-4c49-8603-ab6c95b47801" />
+<img width="1440" height="906" alt="image" src="https://github.com/user-attachments/assets/c13f77a2-561b-4cfa-8cdb-70a080fc5222" />
+<img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/c4176d8c-3d75-4c30-bdd1-adbf7db9c76f" />
+<img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/ff69f6b4-313f-4f3a-a6fa-ccc47764b6df" />
+<img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/ab26cb84-5c61-44c0-88c4-396a13ffbe3e" />
+
 
 # 4. Video
 content
 
 # 5. Project management
-
-**Framework.** The team works in sprints following Scrum practices adapted to a
-four-person academic team. The Scrum Master role rotates each sprint: Isabella
-Hernández held it during Sprint 1 and Isabela Ruiz holds it from Sprint 2 on.
-The other members work as developers.
-
-**Backlog and board.** The product backlog is the prioritised requirement list
-(FR01–FR38, MoSCoW) published in the wiki. Each requirement has its own GitHub
-issue, assigned to one owner and tracked on the project board:
-https://github.com/users/JANDRESMh2/projects/15
-
-**Branching model.** The repository uses three levels:
-
-    main  ←  develop  ←  feature/*
-
-Each requirement is developed on its own branch, named after the requirement it
-implements, and merged into `develop` through a pull request. `develop` is
-promoted to `main` through its own pull request once a sprint's work is stable.
-
-**Sprint 2 status.** Eight requirements were committed for Sprint 2:
-
-| Requirement | Status |
-|---|---|
-| FR06 — Expiration alerts | Delivered |
-| FR08 — Stock consumption registration | Delivered |
-| FR11 — Low stock alerts | Delivered |
-| FR17 — Barcode scanning for ingredient registration | Delivered |
-| FR10 — Low stock threshold configuration | In progress |
-| FR15 — Inventory import from Excel/spreadsheet | In progress |
-| FR18 — Auto-fill product data from barcode scan | In progress |
-| FR24 — Expiration date range filter | In progress |
-
-The delivered requirements are covered by the automated test suite, which grew
-from 38 to 98 passing tests during the sprint.
-
-**Follow-up and communication.** Each member publishes a weekly report answering
-three questions (what was completed, what blocked them, and what they plan next)
-on the Weeklies page, and the team writes a Continue / Start / Stop
-retrospective at the end of each sprint on the Retrospectives page. The team
-also meets to divide work and review progress before each delivery.
+content
 
 
 
