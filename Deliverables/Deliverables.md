@@ -513,13 +513,13 @@ content
 <img src="https://github.com/user-attachments/assets/451a254e-7c5b-4b36-88fc-b833a50eab6d" alt="Crumb_Data_Model" style="max-width:100%; height:auto;">
 
 # 2. Mockups
-<img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/cc5ec8c3-902d-48a2-9090-1e41b51b39fd" />
-<img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/954c8310-1bcb-4205-917e-c830cbec6fdf" />
-<img width="1440" height="1114" alt="image" src="https://github.com/user-attachments/assets/4cd79710-b81f-4c49-8603-ab6c95b47801" />
-<img width="1440" height="906" alt="image" src="https://github.com/user-attachments/assets/c13f77a2-561b-4cfa-8cdb-70a080fc5222" />
-<img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/c4176d8c-3d75-4c30-bdd1-adbf7db9c76f" />
-<img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/ff69f6b4-313f-4f3a-a6fa-ccc47764b6df" />
-<img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/ab26cb84-5c61-44c0-88c4-396a13ffbe3e" />
+<img src="https://github.com/user-attachments/assets/cc5ec8c3-902d-48a2-9090-1e41b51b39fd" alt="Mockup 1" style="max-width:100%; height:auto;">
+<img src="https://github.com/user-attachments/assets/954c8310-1bcb-4205-917e-c830cbec6fdf" alt="Mockup 2" style="max-width:100%; height:auto;">
+<img src="https://github.com/user-attachments/assets/4cd79710-b81f-4c49-8603-ab6c95b47801" alt="Mockup 3" style="max-width:100%; height:auto;">
+<img src="https://github.com/user-attachments/assets/c13f77a2-561b-4cfa-8cdb-70a080fc5222" alt="Mockup 4" style="max-width:100%; height:auto;">
+<img src="https://github.com/user-attachments/assets/c4176d8c-3d75-4c30-bdd1-adbf7db9c76f" alt="Mockup 5" style="max-width:100%; height:auto;">
+<img src="https://github.com/user-attachments/assets/ff69f6b4-313f-4f3a-a6fa-ccc47764b6df" alt="Mockup 6" style="max-width:100%; height:auto;">
+<img src="https://github.com/user-attachments/assets/ab26cb84-5c61-44c0-88c4-396a13ffbe3e" alt="Mockup 7" style="max-width:100%; height:auto;">
 
 
 # 4. Video
