@@ -104,15 +104,8 @@
 ## Component Diagram
 <img width="876" height="271" alt="image" src="https://github.com/user-attachments/assets/a1c6194c-e524-4a04-b033-1230a852998d" />
 
-
-
 ## Data Model / Relational Diagram
 <img width="1536" height="844" alt="image" src="https://github.com/user-attachments/assets/cdcc8faa-e142-48d1-ae23-67272f00d8b8" />
 
 ## Deployment Diagram
-
-
-
-##DIAGRAM 
-
 <img width="1233" height="652" alt="image" src="https://github.com/user-attachments/assets/9cee37bf-973c-4116-a5c5-7b879ce02a6c" />
