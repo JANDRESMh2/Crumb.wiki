@@ -103,7 +103,7 @@
 
 ## Component Diagram
 <img width="876" height="271" alt="image" src="https://github.com/user-attachments/assets/a1c6194c-e524-4a04-b033-1230a852998d" />
-<img width="2410" height="445" alt="Crumb - Components drawio (1)" src="https://github.com/user-attachments/assets/ed72330f-07f6-4329-821e-7bbc7c9c9304" />
+
 
 
 ## Data Model / Relational Diagram
