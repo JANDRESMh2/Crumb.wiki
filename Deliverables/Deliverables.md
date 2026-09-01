@@ -504,7 +504,7 @@ Proposed core entities and relationships: Bakery, User, Ingredient, UnitOfMeasur
 content
 
 ## 1.1. Deployment Diagram
-content
+<img width="876" height="433" alt="image" src="https://github.com/user-attachments/assets/137e2e6f-bb59-453d-b1c5-ddab6d8550b1" />
 
 ## 1.2. Component Diagram
 <img width="876" height="271" alt="image" src="https://github.com/user-attachments/assets/a1c6194c-e524-4a04-b033-1230a852998d" />
