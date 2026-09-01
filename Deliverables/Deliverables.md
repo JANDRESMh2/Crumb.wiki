@@ -507,10 +507,10 @@ content
 content
 
 ## 1.2. Component Diagram
-content
+<img width="876" height="271" alt="image" src="https://github.com/user-attachments/assets/a1c6194c-e524-4a04-b033-1230a852998d" />
 
 ## 1.3. Data Model
-content
+<img width="1536" height="844" alt="image" src="https://github.com/user-attachments/assets/cdcc8faa-e142-48d1-ae23-67272f00d8b8" />
 
 # 2. Mockups
 content
@@ -523,4 +523,11 @@ content
 
 # 5. Project management
 content
+
+
+
+
+
+
+
 
