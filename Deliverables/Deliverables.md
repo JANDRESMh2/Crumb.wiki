@@ -516,7 +516,7 @@ accounts (FR31) are not implemented yet. `get_current_bakery()` is the single
 point that will change once authentication exists.
 
 ## 1.1. Deployment Diagram
-<img width="1420" height="878" alt="Crumb  Deployment drawio" src="https://github.com/user-attachments/assets/74b599f7-87f3-4d37-9422-66d2ce5d648e" />
+<img width="1420" height="664" alt="Crumb  Deployment drawio (1)" src="https://github.com/user-attachments/assets/a6bfd68f-e135-435d-80f2-0cb94f560da9" />
 
 The bakery administrator reaches Crumb from a browser, either on a computer or
 on a tablet, over HTTPS. A USB or Bluetooth barcode scanner is attached to the
