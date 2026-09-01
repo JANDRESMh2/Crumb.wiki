@@ -570,8 +570,6 @@ content
 
 # 5. Project management
 
-# 5. Project management
-
 **Framework.** The team works in sprints following Scrum practices adapted to a
 four-person academic team. The Scrum Master role rotates each sprint: Isabella
 Hernández held it during Sprint 1 and Isabela Ruiz holds it from Sprint 2 on.
