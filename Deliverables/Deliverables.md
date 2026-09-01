@@ -510,7 +510,7 @@ content
 <img width="876" height="271" alt="image" src="https://github.com/user-attachments/assets/a1c6194c-e524-4a04-b033-1230a852998d" />
 
 ## 1.3. Data Model
-<img width="1672" height="941" alt="Crumb_Data_Model" src="https://github.com/user-attachments/assets/451a254e-7c5b-4b36-88fc-b833a50eab6d" />
+<img src="https://github.com/user-attachments/assets/451a254e-7c5b-4b36-88fc-b833a50eab6d" alt="Crumb_Data_Model" style="max-width:100%; height:auto;">
 
 # 2. Mockups
 <img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/cc5ec8c3-902d-48a2-9090-1e41b51b39fd" />
