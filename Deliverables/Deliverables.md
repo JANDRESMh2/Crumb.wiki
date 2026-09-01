@@ -531,7 +531,7 @@ external service in this version: FR19 (AI photo recognition) would add one and
 is not built, and FR37 (WhatsApp) and FR38 (NFC) are Won't Have.
 
 ## 1.2. Component Diagram
-<img width="1653" height="367" alt="ST0251 High-level design-Components drawio (4)" src="https://github.com/user-attachments/assets/2eeb7e79-38e5-488e-a5f8-7f6b26ba989a" />
+<img width="1653" height="391" alt="ST0251 High-level design-Components drawio (5)" src="https://github.com/user-attachments/assets/dfdd5df4-0945-4ffc-a68b-ca1d477b7eae" />
 
 Crumb has two components of its own, matching the two Django applications:
 `inventory`, which owns ingredients, units of measure, stock movements, alerts
