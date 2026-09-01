@@ -515,9 +515,6 @@ content
 # 2. Mockups
 content
 
-# 3. Repository
-content
-
 # 4. Video
 content
 
