@@ -548,6 +548,33 @@ dashed circle and a grey badge are committed for Sprint 2 but not built yet.
 ## 1.3. Data Model
 <img width="1422" height="972" alt="Crumb  Data Model drawio" src="https://github.com/user-attachments/assets/03148a77-e827-4cad-b09d-d39b301b900b" />
 
+The data model is organised by application: the `bakery` app owns the business
+profile, and the `inventory` app owns everything related to ingredients, stock
+and alerts. Entities and fields drawn with a dashed grey border are part of the
+design but are not implemented yet.
+
+| Entity | Purpose | Key relationships |
+|---|---|---|
+| Bakery | The bakery's business profile. Name and address are required; phone, email and tax id are optional | One bakery has many ingredients and many stock movements |
+| User | The accounts that will access the system, with an ADMIN or STAFF role. **Planned (FR31), not implemented yet** | One bakery has many users |
+| UnitOfMeasure | The four units the system accepts (kg, g, units and liters), seeded by a data migration and restricted by a database constraint | One unit is used by many ingredients |
+| Ingredient | A raw material with its current quantity and expiration date. Deleting it is a soft delete through `is_active`, so its history is never lost | Belongs to one bakery and one unit of measure |
+| AlertConfiguration | The per-ingredient thresholds that drive the alerts: the minimum stock level (FR10, FR11) and the expiration warning period (FR06) | Exactly one configuration per ingredient |
+| StockMovement | Every change in stock, typed as stock-in, consumption, correction or loss, with its quantity, date and note | Belongs to one bakery and one ingredient |
+| BarcodeIdentifier | The barcode linked to an ingredient during registration (FR17). The value is unique across the whole system | One ingredient can have several barcodes |
+
+**Design decisions**
+
+- Primary keys are UUIDs instead of sequential integers, so a record can be
+  created without revealing how many records exist.
+- Data integrity is enforced by the database, not only by the forms: an
+  ingredient's quantity cannot become negative, a stock movement's quantity must
+  be greater than zero, an ingredient name is unique within a bakery, and a unit
+  of measure must be one of the four supported ones.
+- `StockMovement.user_id` records who performed each movement, as required by
+  DR02. It is drawn as planned because it depends on the User entity, which
+  arrives with FR31.
+
 # 2. Mockups
 <img src="https://github.com/user-attachments/assets/cc5ec8c3-902d-48a2-9090-1e41b51b39fd" alt="Mockup 1" style="max-width:100%; height:auto;">
 <img src="https://github.com/user-attachments/assets/954c8310-1bcb-4205-917e-c830cbec6fdf" alt="Mockup 2" style="max-width:100%; height:auto;">
@@ -602,10 +629,5 @@ three questions (what was completed, what blocked them, and what they plan next)
 on the Weeklies page, and the team writes a Continue / Start / Stop
 retrospective at the end of each sprint on the Retrospectives page. The team
 also meets to divide the work and review progress before each delivery.
-
-
-
-
-
 
 
