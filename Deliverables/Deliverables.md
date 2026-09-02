@@ -562,8 +562,46 @@ dashed circle and a grey badge are committed for Sprint 2 but not built yet.
 content
 
 # 5. Project management
-content
 
+**Framework.** The team works in sprints following Scrum practices adapted to a
+four-person academic team. The Scrum Master role rotates every sprint: Isabella
+Hernández held it during Sprint 1 and Isabela Ruiz holds it from Sprint 2 on.
+The other members work as developers.
+
+**Backlog and board.** The product backlog is the prioritised requirement list
+(FR01–FR38, MoSCoW) published in the Activities page of this wiki. Each
+requirement has its own GitHub issue with a single owner, tracked on the project
+board: https://github.com/users/JANDRESMh2/projects/15
+
+**Branching model.** The repository uses three levels:
+
+    main  ←  develop  ←  feature/*
+
+Each requirement is developed on its own branch, named after the requirement it
+implements, and merged into `develop` through a pull request. `develop` is
+promoted to `main` through its own pull request once the sprint's work is stable.
+
+**Sprint 2 status.** Eight requirements were committed for Sprint 2:
+
+| Requirement | Status |
+|---|---|
+| FR06 — Expiration alerts | Delivered |
+| FR08 — Stock consumption registration | Delivered |
+| FR10 — Low stock threshold configuration | Delivered |
+| FR11 — Low stock alerts | Delivered |
+| FR17 — Barcode scanning for ingredient registration | Delivered |
+| FR24 — Expiration date range filter | Delivered |
+| FR15 — Inventory import from Excel/spreadsheet | Delivered |
+| FR18 — Auto-fill product data from barcode scan | Delivered |
+
+Every delivered requirement is covered by the automated test suite, which grew
+from 38 to 113 passing tests during the sprint.
+
+**Follow-up and communication.** Each member publishes a weekly report answering
+three questions (what was completed, what blocked them, and what they plan next)
+on the Weeklies page, and the team writes a Continue / Start / Stop
+retrospective at the end of each sprint on the Retrospectives page. The team
+also meets to divide the work and review progress before each delivery.
 
 
 
