@@ -546,7 +546,7 @@ dashed circle and a grey badge are committed for Sprint 2 but not built yet.
 
 
 ## 1.3. Data Model
-<img src="https://github.com/user-attachments/assets/451a254e-7c5b-4b36-88fc-b833a50eab6d" alt="Crumb_Data_Model" style="max-width:100%; height:auto;">
+<img width="1422" height="972" alt="Crumb  Data Model drawio" src="https://github.com/user-attachments/assets/03148a77-e827-4cad-b09d-d39b301b900b" />
 
 # 2. Mockups
 <img src="https://github.com/user-attachments/assets/cc5ec8c3-902d-48a2-9090-1e41b51b39fd" alt="Mockup 1" style="max-width:100%; height:auto;">
