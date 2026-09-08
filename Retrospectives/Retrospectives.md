@@ -61,3 +61,14 @@
 - Leaving branches open without merging them: the longer they wait, the more conflicts they collect against work that has already landed.
 - Merging directly into `develop` without a pull request, which breaks the review step the team agreed on.
 - Leaving half of the sprint's committed requirements unstarted until the final week.
+
+## Sprint 2 (02/09 - 08/09)
+
+- Meeting virtually with the professor during the sprint to show the diagrams and
+  the progress so far. It was a short meeting, but the corrections she gave were
+  small and easy to apply, and it is the reason the team arrived at the Sprint 2
+  presentation prepared instead of finding out about problems during the review.
+- Agreeing on a naming convention that ties each form and view in the code to the
+  requirement it implements. The team had already proposed it internally and the
+  professor recommended the same thing in that meeting, so it was adopted with
+  the backing of both.
