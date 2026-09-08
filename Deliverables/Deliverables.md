@@ -586,7 +586,7 @@ design but are not implemented yet.
 
 
 # 4. Video
-(https://canva.link/ma9boy44ighc9b0)
+https://canva.link/ma9boy44ighc9b0
 
 # 5. Project management
 
