@@ -585,8 +585,7 @@ design but are not implemented yet.
 <img src="https://github.com/user-attachments/assets/ab26cb84-5c61-44c0-88c4-396a13ffbe3e" alt="Mockup 7" style="max-width:100%; height:auto;">
 
 
-# 4. Video
-https://canva.link/ma9boy44ighc9b0
+# 4. Link video: https://canva.link/ma9boy44ighc9b0
 
 # 5. Project management
 
