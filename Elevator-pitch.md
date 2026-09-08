@@ -27,3 +27,12 @@ With that information centralized, a bakery doesn't just stop losing money from 
 Now we'll show you the first functional increment of Crumb.
 
 ## 3. Elevator pitch (01/09/2026)
+In a small bakery, running out of one ingredient can stop production, while unnoticed expiration turns stock into waste.
+
+We are Isabella Hernández, Isabela Ruiz, Jose Mendoza, and Juan Ramirez, and our project is Crumb.
+
+Crumb is a web application for small bakeries that need a simple way to control ingredients and stock. Unlike generic inventory tools, Crumb uses quick, practical workflows designed for the bakery environment.
+
+In Sprint 2, our MVP has grown: it now records stock consumption, warns about low stock and expiration, filters ingredients by expiration date, and supports barcode registration. Barcode auto-fill and user accounts are still pending.
+
+Crumb helps bakeries spend less time guessing and more time producing with control.
