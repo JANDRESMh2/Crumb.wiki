@@ -64,11 +64,11 @@
 
 ## Sprint 2 (02/09 - 08/09)
 
-- Meeting virtually with the professor during the sprint to show the diagrams and
-  the progress so far. It was a short meeting, but the corrections she gave were
-  small and easy to apply, and it is the reason the team arrived at the Sprint 2
-  presentation prepared instead of finding out about problems during the review.
-- Agreeing on a naming convention that ties each form and view in the code to the
-  requirement it implements. The team had already proposed it internally and the
-  professor recommended the same thing in that meeting, so it was adopted with
-  the backing of both.
+**Continue (best practices to keep):**
+
+- Meeting virtually with the professor during the sprint to show the diagrams and the progress so far. It was a short meeting, but the corrections she gave were small and easy to apply, and it is the reason the team arrived at the Sprint 2 presentation prepared instead of finding out about problems during the review.
+- Agreeing on a naming convention that ties each form and view in the code to the requirement it implements. The team had already proposed it internally and the professor recommended the same thing in that meeting, so it was adopted with the backing of both.
+- Keeping the layered separation (models → forms → services → views) in every new requirement, which made merging four features from three different people possible without rewriting anyone's code.
+- Delivering each requirement together with its automated tests: the suite grew from 38 to 113 passing tests during the sprint.
+- Closing the repository gaps raised in the Sprint 1 review by adding a `README.md` with setup instructions and a pinned `requirements.txt`.
+- Using `develop` as an integration step before `main`.
