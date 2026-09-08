@@ -516,7 +516,7 @@ accounts (FR31) are not implemented yet. `get_current_bakery()` is the single
 point that will change once authentication exists.
 
 ## 1.1. Deployment Diagram
-<img width="1420" height="664" alt="Crumb  Deployment drawio (1)" src="https://github.com/user-attachments/assets/a6bfd68f-e135-435d-80f2-0cb94f560da9" />
+<img width="900" alt="Crumb Deployment drawio (1)" src="https://github.com/user-attachments/assets/a6bfd68f-e135-435d-80f2-0cb94f560da9" />
 
 The bakery administrator reaches Crumb from a browser, either on a computer or
 on a tablet, over HTTPS. A USB or Bluetooth barcode scanner is attached to the
@@ -531,7 +531,7 @@ external service in this version: FR19 (AI photo recognition) would add one and
 is not built, and FR37 (WhatsApp) and FR38 (NFC) are Won't Have.
 
 ## 1.2. Component Diagram
-<img width="1653" height="391" alt="ST0251 High-level design-Components drawio (5)" src="https://github.com/user-attachments/assets/dfdd5df4-0945-4ffc-a68b-ca1d477b7eae" />
+<img width="900" alt="ST0251 High-level design-Components drawio (5)" src="https://github.com/user-attachments/assets/dfdd5df4-0945-4ffc-a68b-ca1d477b7eae" />
 
 Crumb has two components of its own, matching the two Django applications:
 `inventory`, which owns ingredients, units of measure, stock movements, alerts
@@ -546,7 +546,7 @@ dashed circle and a grey badge are committed for Sprint 2 but not built yet.
 
 
 ## 1.3. Data Model
-<img width="1422" height="972" alt="Crumb  Data Model drawio" src="https://github.com/user-attachments/assets/03148a77-e827-4cad-b09d-d39b301b900b" />
+<img width="900" alt="Crumb Data Model drawio" src="https://github.com/user-attachments/assets/03148a77-e827-4cad-b09d-d39b301b900b" />
 
 The data model is organised by application: the `bakery` app owns the business
 profile, and the `inventory` app owns everything related to ingredients, stock
