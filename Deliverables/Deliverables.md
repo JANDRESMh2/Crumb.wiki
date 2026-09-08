@@ -535,14 +535,15 @@ is not built, and FR37 (WhatsApp) and FR38 (NFC) are Won't Have.
 
 Crumb has two components of its own, matching the two Django applications:
 `inventory`, which owns ingredients, units of measure, stock movements, alerts
-and barcodes, and `bakery`, which owns the business profile. `inventory`
-depends on `bakery`, because every ingredient belongs to a bakery.
+and barcodes, and `bakery`, which owns the business profile. Every ingredient
+belongs to a bakery, so `inventory` depends on `bakery`.
 
-Each circle is an interface the component provides, named exactly as the
-functionality appears in the Requirements Prioritisation table, and the badge
-next to it is the requirement it implements. Sprint 1 interfaces are drawn
-above the component and Sprint 2 interfaces below it. Interfaces drawn with a
-dashed circle and a grey badge are committed for Sprint 2 but not built yet.
+Each circle is an interface the component provides, named as the functionality
+appears in the Requirements Prioritisation table, and the badge next to it is
+the requirement it implements. The diagram covers the sixteen interfaces
+committed across Sprint 1 and Sprint 2: for the `inventory` component, the
+Sprint 1 interfaces are drawn above it and the Sprint 2 interfaces below it,
+and `bakery` provides the business profile setup interface from Sprint 1.
 
 
 ## 1.3. Data Model
