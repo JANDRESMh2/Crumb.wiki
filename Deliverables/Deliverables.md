@@ -635,3 +635,8 @@ also meets to divide the work and review progress before each delivery.
 
 <img width="1639" height="910" alt="ST0251 High-level design-Components drawio (1)" src="https://github.com/user-attachments/assets/809966ff-cde0-4aa3-a223-1a90a8c84cab" />
 
+
+<img width="1701" height="1241" alt="Crumb_Data_Model_Sprint3_CORREGIDO_dark drawio" src="https://github.com/user-attachments/assets/78cacf37-cd5c-4194-ae54-6a5a4bd35723" />
+
+
+
