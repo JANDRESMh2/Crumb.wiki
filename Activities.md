@@ -109,3 +109,9 @@
 
 ## Deployment Diagram
 <img width="1233" height="652" alt="image" src="https://github.com/user-attachments/assets/9cee37bf-973c-4116-a5c5-7b879ce02a6c" />
+
+
+## EXCEL 
+
+[Crumb_Evaluacion_Usabilidad_UX_con_Evaluacion_Cruzada_BidHaus.xlsx](https://github.com/user-attachments/files/32527825/Crumb_Evaluacion_Usabilidad_UX_con_Evaluacion_Cruzada_BidHaus.xlsx)
+
