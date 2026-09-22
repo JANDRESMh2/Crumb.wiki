@@ -631,3 +631,6 @@ retrospective at the end of each sprint on the Retrospectives page. The team
 also meets to divide the work and review progress before each delivery.
 
 
+# 2. ENTREGA DE LA CLASE (BORRAR Y PONER LO QUE ES)
+<img width="3449" height="539" alt="ST0251 High-level design-Components drawio" src="https://github.com/user-attachments/assets/77a1864a-80f7-4f66-8657-0aedb23041ae" />
+
