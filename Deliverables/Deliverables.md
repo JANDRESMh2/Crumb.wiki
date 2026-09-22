@@ -637,8 +637,6 @@ also meets to divide the work and review progress before each delivery.
 
 <img width="1701" alt="Crumb_Data_Model_Sprint3_DARK_PORTABLE drawio" src="https://github.com/user-attachments/assets/fc95986c-f455-4456-bd7f-b511f5fdec39" />
 
-[Crumb_Evaluacion_Usabilidad_UX_con_Evaluacion_Cruzada_BidHaus.xlsx](https://github.com/user-attachments/files/32527776/Crumb_Evaluacion_Usabilidad_UX_con_Evaluacion_Cruzada_BidHaus.xlsx)
-
-
+<img width="900" alt="Crumb Deployment drawio (1)" src="https://github.com/user-attachments/assets/a6bfd68f-e135-435d-80f2-0cb94f560da9" />
 
 
