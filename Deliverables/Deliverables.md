@@ -632,5 +632,6 @@ also meets to divide the work and review progress before each delivery.
 
 
 # 2. ENTREGA DE LA CLASE (BORRAR Y PONER LO QUE ES)
-<img width="3449" height="539" alt="ST0251 High-level design-Components drawio" src="https://github.com/user-attachments/assets/77a1864a-80f7-4f66-8657-0aedb23041ae" />
+
+<img width="1639" height="910" alt="ST0251 High-level design-Components drawio (1)" src="https://github.com/user-attachments/assets/809966ff-cde0-4aa3-a223-1a90a8c84cab" />
 
