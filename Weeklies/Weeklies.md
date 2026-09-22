@@ -82,4 +82,4 @@
 | Isabella Hernández Posada |  |  |  |
 | Isabela Ruiz de la Ossa |  |  |  |
 | Jose Andres Mendoza |  |  |  |
-| Juan Manuel Ramirez Wilches |  |  |  |
+| Juan Manuel Ramirez Wilches |Continued working on FR12 Daily production registration, defining and implementing the structure needed to register daily production data while keeping it consistent with the existing project architecture.<br> Reviewed the Deliverable 3 template provided by the professor and analyzed the sections that need to be completed for the next delivery.<br> Reviewed the current Data Model in preparation for updating it according to the new functionalities introduced during Sprint 3. |None.  |Finish the development and testing of FR12 Daily production registration.<br> Begin the development of FR13 Daily sales registration after FR12 is completed.<br> Update and complete the Data Model required for Deliverable 3, making sure it reflects the current implementation of the project.<br> Divide and complete the work needed for the Deliverable 3.|
