@@ -635,11 +635,8 @@ also meets to divide the work and review progress before each delivery.
 # 1. Architecture & Data
 
 ## 1.1. Deployment Diagram
-
 <img width="1420" height="878" alt="Crumb  Deployment drawio (3)" src="https://github.com/user-attachments/assets/3a577dcb-33f5-4523-b6a8-872e9f481926" />
-
 ## 1.2. Component Diagram
-
 <img width="1639" height="910" alt="ST0251 High-level design-Components drawio (1)" src="https://github.com/user-attachments/assets/809966ff-cde0-4aa3-a223-1a90a8c84cab" />
 
 ## 1.3. Data Model
