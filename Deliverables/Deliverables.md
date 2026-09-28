@@ -635,13 +635,13 @@ also meets to divide the work and review progress before each delivery.
 # 1. Architecture & Data
 
 ## 1.1. Deployment Diagram
-<img width="1420" height="714" alt="Crumb  Deployment drawio (4)" src="https://github.com/user-attachments/assets/6ba12bb0-1a62-45ab-a87a-b41d7212283b" />
+<img width="1420" alt="Crumb  Deployment drawio (4)" src="https://github.com/user-attachments/assets/6ba12bb0-1a62-45ab-a87a-b41d7212283b" />
 
 ## 1.2. Component Diagram
-<img width="1640" height="910" alt="ST0251 High-level design-Components drawio (6)" src="https://github.com/user-attachments/assets/e488e1b0-db22-429b-967c-633c3fa76ed1" />
+<img width="1640" alt="ST0251 High-level design-Components drawio (6)" src="https://github.com/user-attachments/assets/e488e1b0-db22-429b-967c-633c3fa76ed1" />
 
 ## 1.3. Data Model
-<img width="1502" height="1419" alt="Crumb - Data Model (Sprint 3) drawio" src="https://github.com/user-attachments/assets/c6883bcb-b29d-42ec-a15d-f9e2e01b0155" />
+<img width="1502" alt="Crumb - Data Model (Sprint 3) drawio" src="https://github.com/user-attachments/assets/c6883bcb-b29d-42ec-a15d-f9e2e01b0155" />
 
 # 2. Corporate Image
 
