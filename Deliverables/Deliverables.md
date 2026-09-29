@@ -638,8 +638,6 @@ also meets to divide the work and review progress before each delivery.
 <img width="1420" alt="Crumb  Deployment drawio (4)" src="https://github.com/user-attachments/assets/6ba12bb0-1a62-45ab-a87a-b41d7212283b" />
 
 ## 1.2. Component Diagram
-<img width="1640" alt="ST0251 High-level design-Components drawio (6)" src="https://github.com/user-attachments/assets/e488e1b0-db22-429b-967c-633c3fa76ed1" />
-
 <img width="1639" alt="ST0251 High-level design-Components drawio" src="https://github.com/user-attachments/assets/7c3d6708-34c3-4913-adbc-cea0270a449d" />
 
 ## 1.3. Data Model
