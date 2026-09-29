@@ -634,14 +634,25 @@ also meets to divide the work and review progress before each delivery.
 
 # 1. Architecture & Data
 
+Crumb follows Django's MVT architecture with an additional separation between models, forms, services, views, and templates. During Sprint 3, the architecture was extended to incorporate production management and accommodate new operational requirements while preserving the existing inventory and business profile functionality.
+
 ## 1.1. Deployment Diagram
 <img width="1420" alt="Crumb  Deployment drawio (4)" src="https://github.com/user-attachments/assets/6ba12bb0-1a62-45ab-a87a-b41d7212283b" />
+
+Crumb maintains its proposed client-server architecture, allowing bakery administrators to access the application through HTTPS from desktop and mobile browsers. The proposed deployment uses Render.com, Ubuntu 22.04 LTS, Python 3.14, Django 6.0.7, and SQLite 3.
+Sprint 3 changes: The diagram incorporates the new production application alongside bakery and inventory. It also includes pandas and openpyxl as dependencies proposed for spreadsheet processing. The overall deployment architecture remains unchanged.
 
 ## 1.2. Component Diagram
 <img width="1639" alt="ST0251 High-level design-Components drawio" src="https://github.com/user-attachments/assets/7c3d6708-34c3-4913-adbc-cea0270a449d" />
 
+Crumb is organised into three functional components: bakery manages business profiles, inventory manages ingredients and stock operations, and production manages products and daily bakery operations. Each interface is identified by its corresponding functional requirement.
+Sprint 3 changes: The new production component introduces FR12, FR13, FR14, FR25, and FR27. The diagram also extends the existing components with additional planned functionality, including business profile editing and inventory operations.
+
 ## 1.3. Data Model
-<img width="1732" alt="Data Model — Crumb drawio (4)" src="https://github.com/user-attachments/assets/b29ebd4e-50f7-4dd2-af16-9ce634a45217" />
+<img width="1732" alt="Data Model — Crumb drawio (2)" src="https://github.com/user-attachments/assets/25609a08-e55a-401a-8bf4-0dcbe0afe4e2" />
+
+The relational data model represents the entities, attributes, primary keys, foreign keys, and relationships across Crumb's functional applications.
+Sprint 3 changes: The model incorporates Product and ProductionRecord, developed for FR12, alongside five additional proposed entities supporting sales, unsold product calculations, daily closing summaries, activity logs, and notification preferences. Existing entities and relationships are preserved, while the new structures establish the foundation for integrating production with the remaining Sprint 3 requirements.
 
 
 # 2. Corporate Image
