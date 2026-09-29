@@ -643,13 +643,13 @@ Crumb maintains its proposed client-server architecture, allowing bakery adminis
 Sprint 3 changes: The diagram incorporates the new production application alongside bakery and inventory. It also includes pandas and openpyxl as dependencies proposed for spreadsheet processing. The overall deployment architecture remains unchanged.
 
 ## 1.2. Component Diagram
-<img width="1639" alt="ST0251 High-level design-Components drawio" src="https://github.com/user-attachments/assets/7c3d6708-34c3-4913-adbc-cea0270a449d" />
+<img width="1640" alt="ST0251 High-level design-Components drawio (6)" src="https://github.com/user-attachments/assets/e488e1b0-db22-429b-967c-633c3fa76ed1" />
 
 Crumb is organised into three functional components: bakery manages business profiles, inventory manages ingredients and stock operations, and production manages products and daily bakery operations. Each interface is identified by its corresponding functional requirement.
 Sprint 3 changes: The new production component introduces FR12, FR13, FR14, FR25, and FR27. The diagram also extends the existing components with additional planned functionality, including business profile editing and inventory operations.
 
 ## 1.3. Data Model
-<img width="1732" alt="Data Model — Crumb drawio (2)" src="https://github.com/user-attachments/assets/25609a08-e55a-401a-8bf4-0dcbe0afe4e2" />
+<img width="1502" alt="Crumb - Data Model (Sprint 3) drawio" src="https://github.com/user-attachments/assets/c6883bcb-b29d-42ec-a15d-f9e2e01b0155" />
 
 The relational data model represents the entities, attributes, primary keys, foreign keys, and relationships across Crumb's functional applications.
 Sprint 3 changes: The model incorporates Product and ProductionRecord, developed for FR12, alongside five additional proposed entities supporting sales, unsold product calculations, daily closing summaries, activity logs, and notification preferences. Existing entities and relationships are preserved, while the new structures establish the foundation for integrating production with the remaining Sprint 3 requirements.
