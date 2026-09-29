@@ -640,6 +640,8 @@ also meets to divide the work and review progress before each delivery.
 ## 1.2. Component Diagram
 <img width="1640" alt="ST0251 High-level design-Components drawio (6)" src="https://github.com/user-attachments/assets/e488e1b0-db22-429b-967c-633c3fa76ed1" />
 
+<img width="1639" alt="ST0251 High-level design-Components drawio" src="https://github.com/user-attachments/assets/7c3d6708-34c3-4913-adbc-cea0270a449d" />
+
 ## 1.3. Data Model
 <img width="1732" alt="Data Model — Crumb drawio (4)" src="https://github.com/user-attachments/assets/b29ebd4e-50f7-4dd2-af16-9ce634a45217" />
 
