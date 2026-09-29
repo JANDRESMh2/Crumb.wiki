@@ -643,6 +643,7 @@ also meets to divide the work and review progress before each delivery.
 ## 1.3. Data Model
 <img width="1732" alt="Data Model — Crumb drawio" src="https://github.com/user-attachments/assets/c77c3dab-ef42-4f37-b88b-43af4740fde3" />
 
+<img width="1732" alt="Data Model — Crumb drawio (1)" src="https://github.com/user-attachments/assets/203e2bad-6efc-4829-8c3c-ededc77e8502" />
 
 
 # 2. Corporate Image
