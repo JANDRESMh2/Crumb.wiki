@@ -641,9 +641,7 @@ also meets to divide the work and review progress before each delivery.
 <img width="1640" alt="ST0251 High-level design-Components drawio (6)" src="https://github.com/user-attachments/assets/e488e1b0-db22-429b-967c-633c3fa76ed1" />
 
 ## 1.3. Data Model
-<img width="1732" alt="Data Model — Crumb drawio" src="https://github.com/user-attachments/assets/c77c3dab-ef42-4f37-b88b-43af4740fde3" />
-
-<img width="1732" alt="Data Model — Crumb drawio (1)" src="https://github.com/user-attachments/assets/203e2bad-6efc-4829-8c3c-ededc77e8502" />
+<img width="1732" height="1252" alt="Data Model — Crumb drawio (2)" src="https://github.com/user-attachments/assets/1e8a39cb-fe48-404d-80b0-3ab541724256" />
 
 
 # 2. Corporate Image
