@@ -653,14 +653,11 @@ Sprint 3 changes: The new production component introduces FR12, FR13, FR14, FR25
 The relational data model represents the entities, attributes, primary keys, foreign keys, and relationships across Crumb's functional applications.
 Sprint 3 changes: The model incorporates Product and ProductionRecord, developed for FR12, alongside five additional proposed entities supporting sales, unsold product calculations, daily closing summaries, activity logs, and notification preferences. Existing entities and relationships are preserved, while the new structures establish the foundation for integrating production with the remaining Sprint 3 requirements.
 
-
 # 2. Corporate Image
 <img width="1920"  alt="C" src="https://github.com/user-attachments/assets/a7a4891d-a3ca-4194-9f9a-acec0e3515d2" />
 
 <img width="1901"  alt="image" src="https://github.com/user-attachments/assets/a6d5910d-d4df-4985-b8f2-4660c9d411aa" />
 Aqui podemos ver lo colores y el logo 
-
-
 
 # 4. Video: 
 https://canva.link/u2e83drdfdx6agu
@@ -674,14 +671,3 @@ https://canva.link/u2e83drdfdx6agu
 ## 5.3. Retrospective
 
 # 6. Sprint Review
-
-# 2. ENTREGA DE LA CLASE (BORRAR Y PONER LO QUE ES)
-
-
-<img width="1701" alt="Crumb_Data_Model_Sprint3_DARK_PORTABLE drawio" src="https://github.com/user-attachments/assets/fc95986c-f455-4456-bd7f-b511f5fdec39" />
-
-<img width="900" alt="Crumb Deployment drawio (1)" src="https://github.com/user-attachments/assets/a6bfd68f-e135-435d-80f2-0cb94f560da9" />
-
-
-
-
