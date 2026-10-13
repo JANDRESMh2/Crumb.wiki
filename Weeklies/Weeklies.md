@@ -99,7 +99,7 @@
 | Isabella Hernández Posada | • Finished organising my remaining Sprint 3 requirement, FR25 (History tracking of production and sales), defining how it builds on the production and sales records from FR12 and FR13.<br>• Took part in a team meeting where we confirmed several changes and decisions for Sprint 3 and Deliverable 3. | • I could not upload my remaining requirement (FR25) during the week because of problems with my computer. | • Implement, test and integrate FR25 into `develop` through a pull request.<br>• Continue updating the Deliverable 3 sections of the wiki. |
 | Isabela Ruiz de la Ossa | | | |
 | Jose Andres Mendoza | | | |
-| Juan Manuel Ramirez Wilches | | | |
+| Juan Manuel Ramirez Wilches |Completed the implementation and testing of FR12 – Daily Production Registration and merged PR #58 into develop. Implemented FR13 – Daily Sales Registration, including sales history, automatic total calculation and historical unit price storage, and merged PR #60. Also aligned the Product and ProductionRecord models with the Deliverable 1 data model and reviewed the Sprint 3 production flow to ensure both requirements worked correctly together. |None. |Review the current Sprint 3 progress, verify the remaining requirement distribution, organize the sprint documentation, and start preparing the Deliverable 3 video and Sprint Review demo. |
 
 ## Weekly Report (06/10 - 12/10)
 
@@ -108,7 +108,7 @@
 | Isabella Hernández Posada | • Finished and uploaded FR25 (History tracking of production and sales) and integrated it into `develop` through pull request #61.<br>• Completed and organised the weekly reports of Sprint 3 in the wiki.<br>• Reviewed the Deliverable 3 wiki so that every section is written in English and is clear and consistent.<br>• Updated the `README.md` with the Sprint 3 requirements and pinned the library versions in `requirements.txt`, along with other small fixes in the repository. | None. | • Take part in the Sprint 3 Review and demonstrate FR23 and FR25.<br>• Write the Sprint 3 retrospective with the team.<br>• Help promote `develop` to `main` once all Sprint 3 requirements are merged. |
 | Isabela Ruiz de la Ossa | | | |
 | Jose Andres Mendoza | | | |
-| Juan Manuel Ramirez Wilches | | | |
+| Juan Manuel Ramirez Wilches |Reviewed the Sprint 3 requirement distribution and compared the Word planning document with the actual implementation history in GitHub. Corrected the sprint organization so the document reflects the work actually completed in previous sprints, including the FR15 and FR31 adjustment. Reviewed and corrected GitHub issue labels that were assigned to the wrong sprint and verified the final Sprint 3 and Sprint 4 distribution. Also reviewed the current develop implementation, prepared the Deliverable 3 video structure and pitch, and organized the demo flow for FR12 and FR13 for the Sprint Review. |No blocking issue. The main difficulty was reconciling the original sprint allocation document with the actual GitHub implementation history and correcting inconsistent issue labels. |Finalize the Deliverable 3 Wiki content, prepare the Sprint Review demonstration, validate the final Sprint 3 status, and organize the transition to Sprint 4. |
 
 **Meeting with the Product Owner.**
 
