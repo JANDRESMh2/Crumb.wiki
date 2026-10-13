@@ -644,7 +644,7 @@ Figure 1.1 – Deployment Diagram. Users access Crumb through a web browser on a
 ## 1.2. Component Diagram
 <img width="1640" alt="ST0251 High-level design-Components drawio (6)" src="https://github.com/user-attachments/assets/e488e1b0-db22-429b-967c-633c3fa76ed1" />
 
-Figure 1.3 – Data Model. Relational model of Crumb's SQLite database, grouped by Django app. Solid entities are part of Sprint 3: Bakery and User; UnitOfMeasure, Ingredient, AlertConfiguration, BarcodeIdentifier and StockMovement (inventory); and Product, ProductionRecord, SalesRecord and UnsoldRecord (production). Grey dashed entities are designed for upcoming sprints: ActivityLog (FR28), NotificationPreference (FR29) and DailyClosingSummary (FR27).
+Crumb is organised into three functional components: bakery manages business profiles, inventory manages ingredients and stock operations, and production manages products and daily bakery operations. Each interface is identified by its corresponding functional requirement.
 
 ## 1.3. Data Model
 <img width="1832" height="1332" alt="image" src="https://github.com/user-attachments/assets/a78c8c9f-00e9-479b-8c1f-022d2cf5f5ce" />
@@ -656,7 +656,7 @@ Crumb's identity is inspired by a traditional bakery: warm, simple and easy to r
 
 **Logo.** The name "Crumb" with a bread-crumb isotype; in the app it appears as a terracotta circle with a white serif "C", used as the browser icon.
 
-**Slogan.** "Fresh control, from flour to sale."
+**Slogan.** “Every crumb counts, every ingredient under control.”
 
 **Color palette.**
 
