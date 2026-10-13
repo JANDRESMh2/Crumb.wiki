@@ -681,7 +681,8 @@ Crumb's identity is inspired by a traditional bakery: warm, simple and easy to r
 
 **Brand in the product.** The screenshots show the main interfaces (ingredient catalog, production and sales registration, and the production and sales history) with the brand palette, typography and logo already integrated.
 
-<img width="1920"  alt="C" src="https://github.com/user-attachments/assets/a7a4891d-a3ca-4194-9f9a-acec0e3515d2" />
+<img width="1920"  alt="C (2)" src="https://github.com/user-attachments/assets/4830c4a3-5d3a-4798-8eac-b4d75cd1ad10" />
+
 
 <img width="1901"  alt="image" src="https://github.com/user-attachments/assets/a6d5910d-d4df-4985-b8f2-4660c9d411aa" />
 
