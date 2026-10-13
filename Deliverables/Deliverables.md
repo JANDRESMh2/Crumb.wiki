@@ -652,27 +652,32 @@ Crumb is organised into three functional components: bakery manages business pro
 Figure 1.3 – Data Model. Relational model of Crumb's SQLite database, grouped by Django app. Solid entities are part of Sprint 3: Bakery and User; UnitOfMeasure, Ingredient, AlertConfiguration, BarcodeIdentifier and StockMovement (inventory); and Product, ProductionRecord, SalesRecord and UnsoldRecord (production). Grey dashed entities are designed for upcoming sprints: ActivityLog (FR28), NotificationPreference (FR29) and DailyClosingSummary (FR27).
 
 # 2. Corporate Image
-Crumb's identity is inspired by a traditional bakery: warm, simple and easy to read at a workbench.
+Crumb's identity is inspired by a traditional bakery: warm, simple and easy to read at a workbench. The same colors and typography defined in the brand are the ones used in the application's code (templates/base.html).
 
-**Logo.** The name "Crumb" with a bread-crumb isotype; in the app it appears as a terracotta circle with a white serif "C", used as the browser icon.
+**Logo.** A terracotta circle with a white serif "C" next to the "crumb" wordmark in espresso brown. The same circle is used as the browser icon.
 
-**Slogan.** “Every crumb counts, every ingredient under control.”
+**Slogan.** "Every crumb counts, every ingredient under control." (Spanish original: "Cada migaja cuenta, cada ingrediente bajo control".)
 
-**Color palette.**
+**Brand colors.**
 
 | Color | Hex | Use |
 |---|---|---|
-| Terracotta | #A8541D | Primary color: buttons, links and brand accents |
-| Dark terracotta | #7E3E14 | Hover and pressed states |
+| Terracotta | #A8541D | Logo circle, buttons, links and brand accents |
+| Espresso | #241D16 | "crumb" wordmark and main text |
 | Cream | #FAF7F2 | Page background |
+
+**Supporting interface colors.**
+
+| Color | Hex | Use |
+|---|---|---|
+| Dark terracotta | #7E3E14 | Hover and pressed states |
 | Warm beige | #F4EDE2 | Secondary surfaces |
-| Espresso | #241D16 | Main text |
 | Warm grey | #756A5C | Secondary text |
 | Green | #1F7A43 | Success messages |
 | Amber | #8A6416 | Warnings (expiring or low stock) |
 | Red | #A3271E | Errors and expired items |
 
-**Typography.** Georgia (serif) for titles and the system sans-serif font for body text.
+**Typography.** Georgia (serif) for the logo and titles, and the system sans-serif font for body text.
 
 **Brand in the product.** The screenshots show the main interfaces (ingredient catalog, production and sales registration, and the production and sales history) with the brand palette, typography and logo already integrated.
 
@@ -681,7 +686,7 @@ Crumb's identity is inspired by a traditional bakery: warm, simple and easy to r
 <img width="1901"  alt="image" src="https://github.com/user-attachments/assets/a6d5910d-d4df-4985-b8f2-4660c9d411aa" />
 
 # 4. Video: 
-https://canva.link/u2e83drdfdx6agu
+## https://canva.link/u2e83drdfdx6agu
 
 # 5. Project Management
 
