@@ -690,10 +690,25 @@ Crumb's identity is inspired by a traditional bakery: warm, simple and easy to r
 
 # 5. Project Management
 
+The team works in sprints following Scrum practices adapted to a four-person academic team. During Sprint 3, Juan Manuel Ramírez acted as Scrum Master and the other members worked as developers. Each requirement is tracked as a GitHub issue with a single owner on the project board (https://github.com/users/JANDRESMh2/projects/15), developed on its own `feature/*` branch and merged into `develop` through a pull request; `develop` is promoted to `main` once the sprint's work is stable.
+
 ## 5.1. Backlog
 
-## 5.2. Weekly Meetings
+The complete product backlog (FR01–FR38, prioritised with MoSCoW) and the specification of each requirement, written with the requirements template and including its acceptance criteria, are in the [Activities](https://github.com/JANDRESMh2/Crumb/wiki/Activities) page. Each requirement has its own GitHub issue with a single owner and its tasks, tracked on the project board: https://github.com/users/JANDRESMh2/projects/15
 
-## 5.3. Retrospective
+**Sprint 3 status**
 
-# 6. Sprint Review
+| Requirement | Owner | Status |
+|---|---|---|
+| FR12 — Daily production registration | Juan Manuel Ramírez | Done (PR #58) |
+| FR13 — Daily sales registration | Juan Manuel Ramírez | Done (PR #60) |
+| FR23 — Manual inventory correction | Isabella Hernández | Done (PR #59) |
+| FR25 — History tracking (production and sales) | Isabella Hernández | Done (PR #61) |
+| FR14 — Automatic unsold product calculation | Isabela Ruiz | Done |
+| FR30 — Business profile editing | Isabela Ruiz | Done |
+| FR21 — Import error validation | Jose Andrés Mendoza | Done |
+| FR31a/b — User registration and authentication | Jose Andrés Mendoza | Done |
+
+Every delivered requirement is covered by automated tests, and each one was integrated into `develop` through its own pull request before promoting `develop` to `main`.
+
+
