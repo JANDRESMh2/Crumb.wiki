@@ -92,6 +92,20 @@
 | Jose Andres Mendoza | | | |
 | Juan Manuel Ramirez Wilches | Completed the implementation and testing of FR12 (Daily production registration), including 13 specific tests and a successful performance evaluation. Created and submitted the corresponding Pull Request. Began planning FR13 (Daily sales registration). Updated the Data Model and Deployment Diagram to reflect Sprint 3 requirements and added the architectural diagram descriptions for Deliverable 3. | None. | Continue developing FR13, implementing its functionality, validations, and automated tests. Complete the remaining documentation adjustments for Deliverable 3 and coordinate the integration of FR12 into develop. |
 
-Weekly Report (29/09 - 05/10)
+## Weekly Report (29/09 - 05/10)
 
-Weekly Report (06/10 - 12/10)
+| Team Member | Tasks Completed Last Week | Problems or Blockers | Tasks for Next Week |
+|---|---|---|---|
+| Isabella Hernández Posada | • Finished organising my remaining Sprint 3 requirement, FR25 (History tracking of production and sales), defining how it builds on the production and sales records from FR12 and FR13.<br>• Took part in a team meeting where we confirmed several changes and decisions for Sprint 3 and Deliverable 3. | • I could not upload my remaining requirement (FR25) during the week because of problems with my computer. | • Implement, test and integrate FR25 into `develop` through a pull request.<br>• Continue updating the Deliverable 3 sections of the wiki. |
+| Isabela Ruiz de la Ossa | | | |
+| Jose Andres Mendoza | | | |
+| Juan Manuel Ramirez Wilches | | | |
+
+## Weekly Report (06/10 - 12/10)
+
+| Team Member | Tasks Completed Last Week | Problems or Blockers | Tasks for Next Week |
+|---|---|---|---|
+| Isabella Hernández Posada | • Finished and uploaded FR25 (History tracking of production and sales) and integrated it into `develop` through pull request #61.<br>• Completed and organised the weekly reports of Sprint 3 in the wiki.<br>• Reviewed the Deliverable 3 wiki so that every section is written in English and is clear and consistent.<br>• Updated the `README.md` with the Sprint 3 requirements and pinned the library versions in `requirements.txt`, along with other small fixes in the repository. | None. | • Take part in the Sprint 3 Review and demonstrate FR23 and FR25.<br>• Write the Sprint 3 retrospective with the team.<br>• Help promote `develop` to `main` once all Sprint 3 requirements are merged. |
+| Isabela Ruiz de la Ossa | | | |
+| Jose Andres Mendoza | | | |
+| Juan Manuel Ramirez Wilches | | | |
