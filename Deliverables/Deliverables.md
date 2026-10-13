@@ -639,20 +639,49 @@ Crumb follows Django's MVT architecture with an additional separation between mo
 ## 1.1. Deployment Diagram
 <img width="1192" height="741" alt="image" src="https://github.com/user-attachments/assets/2f2028a0-c9c6-45ee-bc2b-ea8db85385ca" />
 
-Figure 1.1 – Deployment Diagram. Users access Crumb through a web browser on a PC, tablet or phone, with an optional USB/Bluetooth barcode scanner on the PC (FR17). The Django 6.0.7 application is proposed to run on a Render.com Web Service (Ubuntu 22.04, Python 3.14), with three apps (bakery, inventory and production), a front end written in plain HTML and CSS with no external framework, and a SQLite 3 database with nine tables.
+Figure 1.1 – Deployment Diagram. Users access Crumb through a web browser on a PC, tablet or phone, with an optional USB/Bluetooth barcode scanner on the PC (FR17). The Django 6.0.7 application is proposed to run on a Render.com Web Service (Ubuntu 22.04, Python 3.14), with three apps (bakery, inventory and production), a front end written in plain HTML and CSS with no external framework, and a SQLite 3 database.
+
+Changes in Sprint 3: the Bootstrap CDN node was removed because the interface uses only hand-written HTML and CSS; a templates element was added to show where the front end lives; and the database now includes the production tables (Product, ProductionRecord, SalesRecord and UnsoldRecord) and User.
 
 ## 1.2. Component Diagram
 <img width="1640" alt="ST0251 High-level design-Components drawio (6)" src="https://github.com/user-attachments/assets/e488e1b0-db22-429b-967c-633c3fa76ed1" />
 
-Crumb is organised into three functional components: bakery manages business profiles, inventory manages ingredients and stock operations, and production manages products and daily bakery operations. Each interface is identified by its corresponding functional requirement.
-Sprint 3 changes: The new production component introduces FR12, FR13, FR14, FR25, and FR27. The diagram also extends the existing components with additional planned functionality, including business profile editing and inventory operations.
+Figure 1.3 – Data Model. Relational model of Crumb's SQLite database, grouped by Django app. Solid entities are part of Sprint 3: Bakery and User; UnitOfMeasure, Ingredient, AlertConfiguration, BarcodeIdentifier and StockMovement (inventory); and Product, ProductionRecord, SalesRecord and UnsoldRecord (production). Grey dashed entities are designed for upcoming sprints: ActivityLog (FR28), NotificationPreference (FR29) and DailyClosingSummary (FR27).
+
+Changes in Sprint 3: the planned Operations app became the production app, and Product, ProductionRecord, SalesRecord and UnsoldRecord now follow the fields implemented in the code; User moved from planned to implemented (FR31); and StockMovement gained previous_quantity, new_quantity and user_id to support manual inventory correction (FR23).
 
 ## 1.3. Data Model
 <img width="1832" height="1332" alt="image" src="https://github.com/user-attachments/assets/a78c8c9f-00e9-479b-8c1f-022d2cf5f5ce" />
 
-Figure 1.3 – Data Model. Relational model of Crumb’s SQLite database, grouped by Django app. Solid entities are part of Sprint 3: Bakery and User; UnitOfMeasure, Ingredient, AlertConfiguration, BarcodeIdentifier and StockMovement (inventory); and Product, ProductionRecord, SalesRecord and UnsoldRecord (production)
+Figure 1.3 – Data Model. Relational model of Crumb's SQLite database, grouped by Django app. Solid entities are part of Sprint 3: Bakery and User; UnitOfMeasure, Ingredient, AlertConfiguration, BarcodeIdentifier and StockMovement (inventory); and Product, ProductionRecord, SalesRecord and UnsoldRecord (production). Grey dashed entities are designed for upcoming sprints: ActivityLog (FR28), NotificationPreference (FR29) and DailyClosingSummary (FR27).
+
+Changes in Sprint 3: the planned Operations app became the production app, and Product, ProductionRecord, SalesRecord and UnsoldRecord now follow the fields implemented in the code; User moved from planned to implemented (FR31); and StockMovement gained previous_quantity, new_quantity and user_id to support manual inventory correction (FR23).
 
 # 2. Corporate Image
+Crumb's identity is inspired by a traditional bakery: warm, simple and easy to read at a workbench.
+
+**Logo.** The name "Crumb" with a bread-crumb isotype; in the app it appears as a terracotta circle with a white serif "C", used as the browser icon.
+
+**Slogan.** "Fresh control, from flour to sale."
+
+**Color palette.**
+
+| Color | Hex | Use |
+|---|---|---|
+| Terracotta | #A8541D | Primary color: buttons, links and brand accents |
+| Dark terracotta | #7E3E14 | Hover and pressed states |
+| Cream | #FAF7F2 | Page background |
+| Warm beige | #F4EDE2 | Secondary surfaces |
+| Espresso | #241D16 | Main text |
+| Warm grey | #756A5C | Secondary text |
+| Green | #1F7A43 | Success messages |
+| Amber | #8A6416 | Warnings (expiring or low stock) |
+| Red | #A3271E | Errors and expired items |
+
+**Typography.** Georgia (serif) for titles and the system sans-serif font for body text.
+
+**Brand in the product.** The screenshots show the main interfaces (ingredient catalog, production and sales registration, and the production and sales history) with the brand palette, typography and logo already integrated.
+
 <img width="1920"  alt="C" src="https://github.com/user-attachments/assets/a7a4891d-a3ca-4194-9f9a-acec0e3515d2" />
 
 <img width="1901"  alt="image" src="https://github.com/user-attachments/assets/a6d5910d-d4df-4985-b8f2-4660c9d411aa" />
