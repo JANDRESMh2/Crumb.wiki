@@ -637,10 +637,9 @@ also meets to divide the work and review progress before each delivery.
 Crumb follows Django's MVT architecture with an additional separation between models, forms, services, views, and templates. During Sprint 3, the architecture was extended to incorporate production management and accommodate new operational requirements while preserving the existing inventory and business profile functionality.
 
 ## 1.1. Deployment Diagram
-<img width="1192" height="741" alt="image" src="https://github.com/user-attachments/assets/43a9c81c-4094-4e96-91a0-6e09bba7d204" />
+<img width="1192" height="741" alt="image" src="https://github.com/user-attachments/assets/2f2028a0-c9c6-45ee-bc2b-ea8db85385ca" />
 
-Crumb maintains its proposed client-server architecture, allowing bakery administrators to access the application through HTTPS from desktop and mobile browsers. The proposed deployment uses Render.com, Ubuntu 22.04 LTS, Python 3.14, Django 6.0.7, and SQLite 3.
-Sprint 3 changes: The diagram incorporates the new production application alongside bakery and inventory. It also includes pandas and openpyxl as dependencies proposed for spreadsheet processing. The overall deployment architecture remains unchanged.
+Figure 1.1 – Deployment Diagram. Users access Crumb through a web browser on a PC, tablet or phone, with an optional USB/Bluetooth barcode scanner on the PC (FR17). The Django 6.0.7 application is proposed to run on a Render.com Web Service (Ubuntu 22.04, Python 3.14), with three apps (bakery, inventory and production), a front end written in plain HTML and CSS with no external framework, and a SQLite 3 database with nine tables.
 
 ## 1.2. Component Diagram
 <img width="1640" alt="ST0251 High-level design-Components drawio (6)" src="https://github.com/user-attachments/assets/e488e1b0-db22-429b-967c-633c3fa76ed1" />
