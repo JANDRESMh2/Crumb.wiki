@@ -656,7 +656,6 @@ Figure 1.3 – Data Model. Relational model of Crumb’s SQLite database, groupe
 <img width="1920"  alt="C" src="https://github.com/user-attachments/assets/a7a4891d-a3ca-4194-9f9a-acec0e3515d2" />
 
 <img width="1901"  alt="image" src="https://github.com/user-attachments/assets/a6d5910d-d4df-4985-b8f2-4660c9d411aa" />
-Aqui podemos ver lo colores y el logo 
 
 # 4. Video: 
 https://canva.link/u2e83drdfdx6agu
