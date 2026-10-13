@@ -641,21 +641,15 @@ Crumb follows Django's MVT architecture with an additional separation between mo
 
 Figure 1.1 – Deployment Diagram. Users access Crumb through a web browser on a PC, tablet or phone, with an optional USB/Bluetooth barcode scanner on the PC (FR17). The Django 6.0.7 application is proposed to run on a Render.com Web Service (Ubuntu 22.04, Python 3.14), with three apps (bakery, inventory and production), a front end written in plain HTML and CSS with no external framework, and a SQLite 3 database.
 
-Changes in Sprint 3: the Bootstrap CDN node was removed because the interface uses only hand-written HTML and CSS; a templates element was added to show where the front end lives; and the database now includes the production tables (Product, ProductionRecord, SalesRecord and UnsoldRecord) and User.
-
 ## 1.2. Component Diagram
 <img width="1640" alt="ST0251 High-level design-Components drawio (6)" src="https://github.com/user-attachments/assets/e488e1b0-db22-429b-967c-633c3fa76ed1" />
 
 Figure 1.3 – Data Model. Relational model of Crumb's SQLite database, grouped by Django app. Solid entities are part of Sprint 3: Bakery and User; UnitOfMeasure, Ingredient, AlertConfiguration, BarcodeIdentifier and StockMovement (inventory); and Product, ProductionRecord, SalesRecord and UnsoldRecord (production). Grey dashed entities are designed for upcoming sprints: ActivityLog (FR28), NotificationPreference (FR29) and DailyClosingSummary (FR27).
 
-Changes in Sprint 3: the planned Operations app became the production app, and Product, ProductionRecord, SalesRecord and UnsoldRecord now follow the fields implemented in the code; User moved from planned to implemented (FR31); and StockMovement gained previous_quantity, new_quantity and user_id to support manual inventory correction (FR23).
-
 ## 1.3. Data Model
 <img width="1832" height="1332" alt="image" src="https://github.com/user-attachments/assets/a78c8c9f-00e9-479b-8c1f-022d2cf5f5ce" />
 
 Figure 1.3 – Data Model. Relational model of Crumb's SQLite database, grouped by Django app. Solid entities are part of Sprint 3: Bakery and User; UnitOfMeasure, Ingredient, AlertConfiguration, BarcodeIdentifier and StockMovement (inventory); and Product, ProductionRecord, SalesRecord and UnsoldRecord (production). Grey dashed entities are designed for upcoming sprints: ActivityLog (FR28), NotificationPreference (FR29) and DailyClosingSummary (FR27).
-
-Changes in Sprint 3: the planned Operations app became the production app, and Product, ProductionRecord, SalesRecord and UnsoldRecord now follow the fields implemented in the code; User moved from planned to implemented (FR31); and StockMovement gained previous_quantity, new_quantity and user_id to support manual inventory correction (FR23).
 
 # 2. Corporate Image
 Crumb's identity is inspired by a traditional bakery: warm, simple and easy to read at a workbench.
