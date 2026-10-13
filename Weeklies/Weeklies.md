@@ -91,3 +91,7 @@
 | Isabela Ruiz de la Ossa | • Worked on the implementation of my Sprint 3 requirements and continued developing the corresponding functionality.<br>• Prepared and organised the commits for the work completed during the week, leaving the code ready for the final review before uploading it to the repository. | • The commits have not been uploaded yet because I want to review the changes before integrating them and make sure they do not generate conflicts with the rest of the project. | • Review and verify the prepared commits, then upload them to the repository.<br>• Review my teammates’ implementations and confirm that the different Sprint 3 functionalities are compatible and integrate correctly.<br>• Fix any integration issues found during the review. |
 | Jose Andres Mendoza | | | |
 | Juan Manuel Ramirez Wilches | Completed the implementation and testing of FR12 (Daily production registration), including 13 specific tests and a successful performance evaluation. Created and submitted the corresponding Pull Request. Began planning FR13 (Daily sales registration). Updated the Data Model and Deployment Diagram to reflect Sprint 3 requirements and added the architectural diagram descriptions for Deliverable 3. | None. | Continue developing FR13, implementing its functionality, validations, and automated tests. Complete the remaining documentation adjustments for Deliverable 3 and coordinate the integration of FR12 into develop. |
+
+Weekly Report (29/09 - 05/10)
+
+Weekly Report (06/10 - 12/10)
