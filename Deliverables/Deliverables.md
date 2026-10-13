@@ -648,12 +648,9 @@ Crumb is organised into three functional components: bakery manages business pro
 Sprint 3 changes: The new production component introduces FR12, FR13, FR14, FR25, and FR27. The diagram also extends the existing components with additional planned functionality, including business profile editing and inventory operations.
 
 ## 1.3. Data Model
-<img width="1832" height="1332" alt="image" src="https://github.com/user-attachments/assets/2a1ee0e2-83b6-460a-9286-49575a674e91" />
+<img width="1832" height="1332" alt="image" src="https://github.com/user-attachments/assets/a78c8c9f-00e9-479b-8c1f-022d2cf5f5ce" />
 
-<img width="1502" alt="Crumb - Data Model (Sprint 3) drawio" src="https://github.com/user-attachments/assets/c6883bcb-b29d-42ec-a15d-f9e2e01b0155" />
-
-The relational data model represents the entities, attributes, primary keys, foreign keys, and relationships across Crumb's functional applications.
-Sprint 3 changes: The model incorporates Product and ProductionRecord, developed for FR12, alongside five additional proposed entities supporting sales, unsold product calculations, daily closing summaries, activity logs, and notification preferences. Existing entities and relationships are preserved, while the new structures establish the foundation for integrating production with the remaining Sprint 3 requirements.
+Figure 1.3 – Data Model. Relational model of Crumb’s SQLite database, grouped by Django app. Solid entities are part of Sprint 3: Bakery and User; UnitOfMeasure, Ingredient, AlertConfiguration, BarcodeIdentifier and StockMovement (inventory); and Product, ProductionRecord, SalesRecord and UnsoldRecord (production)
 
 # 2. Corporate Image
 <img width="1920"  alt="C" src="https://github.com/user-attachments/assets/a7a4891d-a3ca-4194-9f9a-acec0e3515d2" />
