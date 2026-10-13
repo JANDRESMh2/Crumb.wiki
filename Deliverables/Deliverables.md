@@ -648,8 +648,7 @@ Crumb is organised into three functional components: bakery manages business pro
 Sprint 3 changes: The new production component introduces FR12, FR13, FR14, FR25, and FR27. The diagram also extends the existing components with additional planned functionality, including business profile editing and inventory operations.
 
 ## 1.3. Data Model
-
-<img width="1832" height="1332" alt="image" src="https://github.com/user-attachments/assets/7add6943-ba51-48c4-923f-2754b7d545f2" />
+<img width="1832" height="1332" alt="image" src="https://github.com/user-attachments/assets/2a1ee0e2-83b6-460a-9286-49575a674e91" />
 
 <img width="1502" alt="Crumb - Data Model (Sprint 3) drawio" src="https://github.com/user-attachments/assets/c6883bcb-b29d-42ec-a15d-f9e2e01b0155" />
 
