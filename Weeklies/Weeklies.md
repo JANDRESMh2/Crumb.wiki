@@ -109,3 +109,9 @@
 | Isabela Ruiz de la Ossa | | | |
 | Jose Andres Mendoza | | | |
 | Juan Manuel Ramirez Wilches | | | |
+
+**Meeting with the Product Owner.**
+
+| Date | Participants | Topics and agreements |
+|---|---|---|
+| DD/10 | Whole team and the Product Owner | Isabela Ruiz presented the current version of Crumb and the Product Owner tried the application himself. His feedback was positive: he liked the product and how it supports the bakery's daily work. Most of his comments focused on speed, so the team agreed to keep the workflows short and quick to use in the next sprint. |
