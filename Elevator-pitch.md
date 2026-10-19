@@ -36,3 +36,15 @@ Crumb is a web application for small bakeries that need a simple way to control 
 In Sprint 2, our MVP has grown: it now records stock consumption, warns about low stock and expiration, filters ingredients by expiration date, and supports barcode registration. Barcode auto-fill and user accounts are still pending.
 
 Crumb helps bakeries spend less time guessing and more time producing with control.
+
+1. Elevator pitch (13/10/2026)
+
+In a small bakery, running out of even a single ingredient can stop production, while failing to notice that a product did not sell or how much was produced during the day can lead to waste and losses.
+
+We are Isabella Hernández, Isabela Ruiz, José Mendoza, and Juan Ramírez, and our project is called Crumb.
+
+Crumb is a web application for small bakeries that need a simple way to manage their ingredients, inventory, and daily operations. Unlike generic inventory tools, Crumb uses fast and practical processes designed specifically for the bakery environment.
+
+In Sprint 3, our MVP went beyond inventory management. It now allows users to record the daily production of products, register sales, and keep a history of these operations. We also added manual inventory adjustments, allowing users to record changes when the actual quantity does not match the quantity recorded in the system.
+
+Crumb aims to connect inventory with what actually happens in the bakery every day, so that its administrators have greater control over production, sales, and ingredients, and can make better decisions using information from their own business
