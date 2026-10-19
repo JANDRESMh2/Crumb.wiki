@@ -37,7 +37,7 @@ In Sprint 2, our MVP has grown: it now records stock consumption, warns about lo
 
 Crumb helps bakeries spend less time guessing and more time producing with control.
 
-1. Elevator pitch (13/10/2026)
+## 1. Elevator pitch (13/10/2026)
 
 In a small bakery, running out of even a single ingredient can stop production, while failing to notice that a product did not sell or how much was produced during the day can lead to waste and losses.
 
