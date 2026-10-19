@@ -110,7 +110,7 @@
 | Jose Andres Mendoza | | | |
 | Juan Manuel Ramirez Wilches |Reviewed the Sprint 3 requirement distribution and compared the Word planning document with the actual implementation history in GitHub. Corrected the sprint organization so the document reflects the work actually completed in previous sprints, including the FR15 and FR31 adjustment. Reviewed and corrected GitHub issue labels that were assigned to the wrong sprint and verified the final Sprint 3 and Sprint 4 distribution. Also reviewed the current develop implementation, prepared the Deliverable 3 video structure and pitch, and organized the demo flow for FR12 and FR13 for the Sprint Review. |No blocking issue. The main difficulty was reconciling the original sprint allocation document with the actual GitHub implementation history and correcting inconsistent issue labels. |Finalize the Deliverable 3 Wiki content, prepare the Sprint Review demonstration, validate the final Sprint 3 status, and organize the transition to Sprint 4. |
 
-**Meeting with the Product Owner.**
+## Meeting with the Product Owner. 
 
 | Date | Participants | Topics and agreements |
 |---|---|---|
