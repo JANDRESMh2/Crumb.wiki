@@ -72,3 +72,39 @@
 - Delivering each requirement together with its automated tests: the suite grew from 38 to 113 passing tests during the sprint.
 - Closing the repository gaps raised in the Sprint 1 review by adding a `README.md` with setup instructions and a pinned `requirements.txt`.
 - Using `develop` as an integration step before `main`.
+
+## Sprint 3 — Follow-up meeting with the professor (29/09)
+
+**Continue (best practices to keep):**
+
+- Meeting virtually with the professor in the middle of the sprint. The conversation was short and to the point, and it let the team clear doubts before the delivery instead of discovering them at the review.
+- Using that meeting to go over the diagrams. They were reorganised during the conversation and ended up complying with what was asked.
+- Saying out loud the problems each member was having, so the professor knew the real state of the team and not only the finished work.
+
+**Start (process improvements to implement):**
+
+- Clarifying inside the team which requirements belong to the sprint and who owns each one. There was confusion about the FRs that took part of the meeting to untangle.
+- Having a backup plan for hardware problems. Two members had trouble with a laptop charger during a week when the team had to show reports and progress in code.
+
+**Stop (problems or bottlenecks to eliminate):**
+
+- Arriving at the follow-up meetings with doubts about the requirements that the team could have resolved on its own beforehand.
+
+
+## Sprint 3 — Sprint Review 3 (13/10)
+
+**Continue (best practices to keep):**
+
+- Delivering the committed requirements on time. Juan Manuel Ramírez and Isabella Hernández completed theirs for this delivery.
+- Reporting blockers openly during the review instead of hiding them, which let the professor give the team a clear way forward.
+
+**Start (process improvements to implement):**
+
+- Finishing the committed requirements before the review date, so the delivery does not depend on a second chance.
+- Raising a blocker as soon as it appears and not at the review, when there is no time left to help.
+
+**Stop (problems or bottlenecks to eliminate):**
+
+- Leaving part of the sprint's requirements unfinished until the day of the review.
+
+**Outcome:** two members reported problems that kept them from finishing their requirements. The professor asked both of them to resolve those issues and complete the delivery, and the definitive Sprint 3 grade will be given afterwards.
