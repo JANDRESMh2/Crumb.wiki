@@ -714,13 +714,37 @@ Every delivered requirement is covered by automated tests, and each one was inte
 
 # Deliverable 4: PMV + Documentation
 ## 1. Validation of Product Vision and Course Requirements
-| Initial Definition | Achievement Level | Evidence
+
+| Element | Initial Definition | Achievement Level | Evidence |
+|---|---|---|---|
+| Vision |  |  |  |
+| Target group |  |  |  |
+| Needs |  |  |  |
+| Product |  |  |  |
+| Business Goals |  |  |  |
 
 ### 1.2. Data Analytics Requirement Validation
-Analytics Feature | Data Used | Insight Generated | Decision Supported
+
+| Analytics Feature | Data Used | Insight Generated | Decision Supported |
+|---|---|---|---|
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
 
 ### 1.3. Project Requirements
-| ID | Description | Developed | Sprint | Responsible
+
+| Requirement Identifier | Requirement Description | Developed (Yes / No) | Sprint | Responsible Team Member |
+|---|---|---|---|---|
+|  |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
 
 ### 1.4. Deployment Validation
 
@@ -730,7 +754,15 @@ Analytics Feature | Data Used | Insight Generated | Decision Supported
 ### 2.3. Data Model
 
 ## 3. Usability analysis
-Usability Issue | Severity | Improvement implemented
+| Usability Issue | Severity (High / Medium / Low) | Improvement implemented |
+|---|---|---|
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
 
 ## 4. Repository
 ## 5. Executive Project Infographic
