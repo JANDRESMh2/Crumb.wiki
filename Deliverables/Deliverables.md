@@ -712,4 +712,31 @@ The complete product backlog (FR01–FR38, prioritised with MoSCoW) and the spec
 
 Every delivered requirement is covered by automated tests, and each one was integrated into `develop` through its own pull request before promoting `develop` to `main`.
 
+# Deliverable 4: PMV + Documentation
+## 1. Validation of Product Vision and Course Requirements
+| Initial Definition | Achievement Level | Evidence
+
+### 1.2. Data Analytics Requirement Validation
+Analytics Feature | Data Used | Insight Generated | Decision Supported
+
+### 1.3. Project Requirements
+| ID | Description | Developed | Sprint | Responsible
+
+### 1.4. Deployment Validation
+
+## 2. System design
+### 2.1. Deployment View
+### 2.2. Implementation View
+### 2.3. Data Model
+
+## 3. Usability analysis
+Usability Issue | Severity | Improvement implemented
+
+## 4. Repository
+## 5. Executive Project Infographic
+## 6. Limitations and Future Work
+## 7. Project Management
+### 7.1. Backlog
+
+
 
