@@ -770,7 +770,7 @@ Every delivered requirement is covered by automated tests, and each one was inte
 ## 7. Project Management
 ### 7.1. Backlog
 
-<img width="2150" height="992" alt="image" src="https://github.com/user-attachments/assets/a3a7d661-e62d-499f-8de8-e4dc2c6c3509" />
+<img width="2129" height="861" alt="image" src="https://github.com/user-attachments/assets/b99ef784-f10e-4e3c-a213-ea1a95a21e2d" />
 
 
 
