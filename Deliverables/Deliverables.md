@@ -770,7 +770,7 @@ Every delivered requirement is covered by automated tests, and each one was inte
 ## 7. Project Management
 ### 7.1. Backlog
 
+<img width="2150" height="992" alt="image" src="https://github.com/user-attachments/assets/a3a7d661-e62d-499f-8de8-e4dc2c6c3509" />
 
-<img width="2150" height="992" alt="Crumb - Components (Sprint 4) drawio" src="https://github.com/user-attachments/assets/10b52ef2-5b47-41a3-9a31-55e79c6ae897" />
 
 
