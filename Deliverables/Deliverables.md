@@ -771,4 +771,5 @@ Every delivered requirement is covered by automated tests, and each one was inte
 ### 7.1. Backlog
 
 
+<img width="2150" height="992" alt="image" src="https://github.com/user-attachments/assets/d85e9ee7-edf3-4271-9bf5-56df959133ff" />
 
