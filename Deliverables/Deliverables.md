@@ -721,8 +721,7 @@ Every delivered requirement is covered by automated tests, and each one was inte
 | Target group |  |  |  |
 | Needs |  |  |  |
 | Product |  |  |  |
-| Business Goals |  |  |  |
-
+ 
 ### 1.2. Data Analytics Requirement Validation
 
 | Analytics Feature | Data Used | Insight Generated | Decision Supported |
@@ -733,7 +732,6 @@ Every delivered requirement is covered by automated tests, and each one was inte
 | Unsold products (FR14) | Production against sales, per product and per day | Daily overproduction, product by product | How much of each product to bake the next day |
 
 ### 1.3. Project Requirements
-
 | Requirement Identifier | Requirement Description | Developed (Yes / No) | Sprint | Responsible Team Member |
 |---|---|---|---|---|
 | FR01 | The Crumb system shall provide the bakery administrator with the ability to register a new ingredient, including its name, quantity, unit of measure, and expiration date, within 3 seconds. | Yes | 1 | Isabella Hernández Posada |
@@ -776,6 +774,7 @@ Every delivered requirement is covered by automated tests, and each one was inte
 | FR36 | The Crumb system could provide the bakery administrator with the ability to view sales analytics identifying the best-selling products within a selected period. | Yes | 4 | Isabella Hernández Posada |
 | FR37 | The Crumb system won't be able to integrate towards WhatsApp all the low-stock and expiration notifications, in this version of the project. | No | — | Won't have in this version |
 | FR38 | The Crumb system won't be able to identify from NFC stickers each ingredient's data, in this version of the project. | No | — | Won't have in this version |
+| FR39 | The Crumb system should provide the bakery administrator with the ability to switch the interface between English and Spanish, keeping the chosen language for the rest of the session, within 2 seconds. | Yes | 4 | Isabella Hernández Posada |
 
 ### 1.4. Deployment Validation
 
@@ -785,10 +784,11 @@ Every delivered requirement is covered by automated tests, and each one was inte
 ### 2.3. Data Model
 
 ## 3. Usability analysis
+
 | Usability Issue | Severity (High / Medium / Low) | Improvement implemented |
 |---|---|---|
 | Quantities typed with a comma were saved wrong without warning anyone: typing 9,56 stored 956, because the browser applied its own language to the number field | High | Every form now uses a shared decimal field that reads a comma and a dot the same way, and refuses an ambiguous amount such as 1,000 instead of guessing what it means |
-| The interface was only in English, while the people who use it work in Spanish | Medium | The whole interface is translated and the header carries an EN / ES switch that keeps the choice for the session. The screen now shows 13,5% and the form already accepted 12,5, so what is read and what is typed finally agree |
+| The interface was only in English, while the people who use it work in Spanish | Medium | The whole interface is translated and the header carries an EN / ES switch that keeps the choice for the session (FR39). The screen now shows 13,5% and the form already accepted 12,5, so what is read and what is typed finally agree |
 | When the Product Owner tried the application he asked for the daily workflows to be quicker | Medium | Alerts can be turned off one type at a time (FR29), so the ingredient list only shows what the baker is actually watching |
 | The production and sales history did not say who had registered each record | Low | Stock-ins, corrections and sales are recorded with their user, and the activity log (FR28) shows them in one place |
 
