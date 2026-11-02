@@ -825,7 +825,8 @@ The libraries and their pinned versions are listed in `requirements.txt`: Django
 
 ## 5. Executive Project Infographic
 
-<img width="1448" alt="Infografía Crumb_ operaciones de panadería bajo control" src="https://github.com/user-attachments/assets/84c6692b-fd8d-45f0-9677-305666e199d3" />
+
+<img width="2400" alt="Crumb_Executive_Infographic_Vector" src="https://github.com/user-attachments/assets/90eff7f5-917b-4a4c-a7e2-1e69ada01a20" />
 
 
 ## 6. Limitations and Future Work 
