@@ -779,9 +779,16 @@ Every delivered requirement is covered by automated tests, and each one was inte
 ### 1.4. Deployment Validation
 
 ## 2. System design
+
 ### 2.1. Deployment View
+<img width="2129" height="861" alt="image" src="https://github.com/user-attachments/assets/4eca2d17-976f-444c-b107-a85dcbdfa73b" />
+
 ### 2.2. Implementation View
+<img width="1192" height="742" alt="image" src="https://github.com/user-attachments/assets/b8d9445b-1405-4bd4-92a8-a2fe353aaaf4" />
+
 ### 2.3. Data Model
+<img width="1302" height="1281" alt="image" src="https://github.com/user-attachments/assets/8a61d6c0-dc0c-425d-9453-00523474c5ed" />
+
 
 ## 3. Usability analysis
 
@@ -815,8 +822,6 @@ The libraries and their pinned versions are listed in `requirements.txt`: Django
 ## 5. Executive Project Infographic
 ## 6. Limitations and Future Work 
 ## 7. Project Management
-
-## 7.1. Backlog
 
 ## 7.1. Backlog
 
