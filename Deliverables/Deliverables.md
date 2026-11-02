@@ -749,8 +749,8 @@ Every delivered requirement is covered by automated tests, and each one was inte
 | FR13 | The Crumb system shall provide the bakery administrator with the ability to register the daily sales of baked products within 3 seconds. | Yes | 3 | Juan Manuel Ramirez Wilches |
 | FR14 | As soon as the daily sales are registered, the Crumb system shall calculate the quantity of unsold products for that day within 2 seconds. | Yes | 3 | Isabela Ruiz de la Ossa |
 | FR15 | The Crumb system shall be able to import from an Excel/spreadsheet file all the ingredient records it contains within 10 seconds. | Yes | 2 | Jose Andres Mendoza |
-| FR16a | The Crumb system shall be able to export towards an Excel file the inventory report within 10 seconds. | Si | 4 | Juan Manuel Ramirez Wilches |
-| FR16b | The Crumb system shall be able to export towards a PDF file the inventory report within 10 seconds. | Si | 4 | Juan Manuel Ramirez Wilches |
+| FR16a | The Crumb system shall be able to export towards an Excel file the inventory report within 10 seconds. | Yes | 4 | Juan Manuel Ramirez Wilches |
+| FR16b | The Crumb system shall be able to export towards a PDF file the inventory report within 10 seconds. | Yes | 4 | Juan Manuel Ramirez Wilches |
 | FR17 | The Crumb system should be able to import from a barcode scanner the ingredient's identification data during registration within 2 seconds. | Yes | 2 | Isabella Hernández Posada |
 | FR18 | As soon as a barcode is scanned, the Crumb system should auto-fill the ingredient's registration fields within 2 seconds. | Yes | 2 | Jose Andres Mendoza |
 | FR19 | The Crumb system should provide the bakery administrator with the ability to register an ingredient by taking a photo, using AI-powered recognition to identify it, within 5 seconds. | No | — | Dropped from the scope during Sprint 4 |
