@@ -825,33 +825,6 @@ The libraries and their pinned versions are listed in `requirements.txt`: Django
 
 ## 5. Executive Project Infographic
 ## 6. Limitations and Future Work 
-**Technical limitations**
-
-- The application is not deployed. It runs locally with `python manage.py runserver`; the deployment diagram shows the hosting provider as a proposal still to be confirmed.
-- The database is SQLite, a single file next to the code. It is enough for one bakery, but it does not handle several people writing at the same time the way PostgreSQL would.
-- One deployment serves one bakery. The system resolves the bakery as the only row in the table, so hosting two bakeries means two installations.
-- Signing in is optional. The authentication works, but the screens do not require it yet, so records created before anyone signs in are stored without a user.
-
-**Functional limitations**
-
-- Reports cannot be exported (FR16a, FR16b): the numbers can be read on screen but not taken out of the system.
-- There is no password recovery (FR32), so an administrator who forgets the password depends on someone else.
-- Expired ingredients are reported in quantity and not in money, because the inventory does not record what each ingredient costs.
-
-**Planned but not completed**
-
-- FR16a and FR16b, report export to Excel and PDF.
-- FR32, password recovery.
-- FR19 and FR20, registering an ingredient from a photo with AI recognition, dropped from the scope during Sprint 4.
-- FR33 (Dashboard), FR34 (Scheduled Orders) and FR35 (Ingredient categorization) are in progress and did not close within the sprint.
-
-**Future enhancements**
-
-- Deploy the application, so the bakery can use it from the devices the deployment diagram already assumes.
-- Record the cost of each ingredient at stock-in, which would let the loss report value expired ingredients in money and not only in quantity.
-- Generate the daily closing from a scheduled job, so the summary exists before anyone opens the screen.
-- Extend the system to support more than one bakery per installation, which the layered separation by app already makes possible.
-
 ## 7. Project Management
 
 ## 7.1. Backlog
