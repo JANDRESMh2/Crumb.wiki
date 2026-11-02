@@ -784,14 +784,14 @@ Every delivered requirement is covered by automated tests, and each one was inte
 ## 2. System design
 
 ### 2.1. Deployment View
-<img width="1192" height="742" alt="image" src="https://github.com/user-attachments/assets/b8d9445b-1405-4bd4-92a8-a2fe353aaaf4" />
+<img width="1192" alt="image" src="https://github.com/user-attachments/assets/b8d9445b-1405-4bd4-92a8-a2fe353aaaf4" />
 
 ### 2.2. Implementation View
-<img width="1917" height="775" alt="image" src="https://github.com/user-attachments/assets/09f0cfad-624f-4ae0-baca-0272c526fad6" />
+<img width="1917" alt="image" src="https://github.com/user-attachments/assets/09f0cfad-624f-4ae0-baca-0272c526fad6" />
 <a href="https://n9.cl/2qfp5">Crumb - Components</a>
 
 ### 2.3. Data Model
-<img width="1302" height="1281" alt="image" src="https://github.com/user-attachments/assets/8a61d6c0-dc0c-425d-9453-00523474c5ed" />
+<img width="1302" alt="image" src="https://github.com/user-attachments/assets/8a61d6c0-dc0c-425d-9453-00523474c5ed" />
 
 
 ## 3. Usability analysis
@@ -825,6 +825,60 @@ The libraries and their pinned versions are listed in `requirements.txt`: Django
 
 ## 5. Executive Project Infographic
 ## 6. Limitations and Future Work 
+
+Crumb is designed to support the day-to-day operations of small bakeries through ingredient inventory management, stock movements, expiration and low-stock alerts, production and sales records, and operational reporting. With the requirements assigned to Sprint 4 completed, the final scope also includes Excel/PDF report export (FR16), loss reporting (FR26), automatic daily closing summaries (FR27), user activity logs (FR28), notification preferences (FR29), password recovery (FR32), scheduled orders (FR34), ingredient categorization (FR35), and sales analytics (FR36).
+
+These capabilities provide a functional foundation for bakery administration. Nevertheless, the solution retains limitations related to scalability, the depth of operational automation, data quality, and external integrations. The following analysis distinguishes those limitations from features intentionally left outside the completed Sprint 4 scope.
+
+### 6.1. Technical Limitations
+
+| Technical Limitation | Description | Potential Future Improvement |
+|---|---|---|
+| **Database scalability** | Crumb uses SQLite, a practical choice for development and small-scale operation. A larger deployment with more simultaneous users and transactions would require additional testing and may benefit from a different database engine. | Evaluate PostgreSQL and introduce database performance monitoring, transaction tests, and a migration strategy. |
+| **Single-bakery architecture** | The current application is centered on one bakery per deployment rather than a complete multi-tenant platform with independent organizations. | Introduce bakery-specific account membership, data isolation, and permissions so multiple businesses can use the same hosted system safely. |
+| **Production-to-inventory integration** | Production records and ingredient stock movements are managed within Crumb, but there is no complete recipe or bill-of-materials workflow that automatically deducts raw ingredients when finished products are produced. | Add recipes, ingredient quantities per product, and transactional stock deductions linked to confirmed production records. |
+| **User permissions** | Registration, authentication, password recovery, and activity logging support account management and traceability. However, a detailed role-based authorization model for different bakery employees and administrators remains an opportunity for improvement. | Define employee and administrator roles, enforce permissions for sensitive operations, and verify access restrictions through automated tests. |
+| **Production deployment and non-functional validation** | Functional implementation alone does not establish sustained performance, uptime, security, or responsiveness under real bakery workloads. The system requires environment-specific verification before larger-scale use. | Use production-safe settings, HTTPS, automated deployment checks, application monitoring, load tests, and end-to-end validation on the target hosting environment. |
+
+### 6.2. Functional Limitations
+
+| Functional Limitation | Description | Potential Future Improvement |
+|---|---|---|
+| **Barcode-assisted registration** | Barcode functionality can identify previously registered ingredients, particularly during stock-in. Automatically retrieving and filling complete details for a previously unknown ingredient is more limited without an external product-information source. | Integrate an appropriate product database and add a review step before saving retrieved information. |
+| **Spreadsheet error reporting** | The import workflow validates required columns and some invalid values, but feedback for a file containing multiple incorrect rows can be made more complete and actionable. | Provide row numbers, field-specific messages, and a downloadable validation report so users can correct all issues before importing. |
+| **Monetary loss evaluation** | Loss reporting can identify operational waste, such as expired ingredients and unsold products, but estimating the full financial impact requires reliable ingredient purchase costs and production cost information. | Record ingredient acquisition costs, model recipe costs, and calculate estimated monetary losses and margins. |
+| **Predictive decision support** | Scheduled orders, daily summaries, report exports, and sales analytics support operational decisions. However, predictive demand forecasting and automatic purchasing recommendations are beyond the implemented scope. | Analyze sales trends over time and develop forecasting tools to support production volumes and procurement decisions. |
+
+### 6.3. Planned Features Not Completed
+
+The following requirements are outside the set of GitHub issues labeled **Sprint 4**. They are therefore not treated as completed under the final Sprint 4 scope assumed for this document.
+
+| Requirement | Planned Functionality | Status and Reason for Deferral |
+|---|---|---|
+| **FR19** | AI-powered photo recognition for ingredient registration | The issue is currently marked *Won't Have*, rather than *Sprint 4*. Camera-based recognition would require an image-processing workflow, reliable recognition results, and additional validation. |
+| **FR20** | Photo confirmation or retry before ingredient registration | This issue is not assigned to Sprint 4. It depends on a photo-recognition workflow and should be implemented alongside FR19 if that capability is introduced. |
+| **FR33** | Dashboard of key inventory and sales indicators | The dashboard is an optional *Could Have* requirement without a Sprint 4 assignment. Existing reports and analytics cover specific information needs, while a unified dashboard remains an enhancement. |
+| **FR37** | WhatsApp integration for low-stock and expiration notifications | Explicitly deferred from the current release. Integration would introduce third-party service setup, messaging policies, and ongoing maintenance. |
+| **FR38** | NFC-based ingredient identification | Explicitly deferred from the current release. The feature would require NFC-compatible devices and an additional identification workflow. |
+
+**Scope clarification:** FR34 (Scheduled Orders), FR35 (Ingredient Categorization), and FR36 (Sales Analytics) are **not** listed as incomplete features because their GitHub issues carry the **Sprint 4** label and are assumed completed here, alongside the other Sprint 4 requirements.
+
+### 6.4. Future Enhancements
+
+1. **Recipe-based stock automation.** Connect each finished product to its ingredients and automatically reduce raw-material inventory when production is recorded. This would strengthen the relationship between inventory, production, losses, and purchasing.
+2. **Cost and profitability analysis.** Capture acquisition and production costs to extend existing sales analytics and loss reports with margins, waste costs, and more detailed financial indicators.
+3. **Multi-bakery support and advanced roles.** Allow several bakery businesses to operate independently and manage administrator and employee permissions without exposing one bakery's records to another.
+4. **Predictive planning.** Build on production, sales analytics, and scheduled orders to estimate demand, recommend production quantities, and identify future replenishment needs.
+5. **Unified operational dashboard.** Implement FR33 to bring key stock, sales, production, and loss indicators together in one overview, with filters and historical comparisons.
+6. **Additional data-entry and communication channels.** Reassess photo recognition and confirmation (FR19–FR20), WhatsApp alerts (FR37), and NFC identification (FR38) if user research demonstrates sufficient value to justify their integration and maintenance costs.
+
+### 6.5. Conclusion
+
+With the Sprint 4 requirements completed, Crumb offers an integrated foundation for managing a small bakery's inventory, production, sales, reporting, loss tracking, notifications, and user accounts. The remaining limitations mainly concern expanding the system beyond its initial operational context and increasing automation and analytical depth.
+
+Future development should prioritize the connection between recipes and inventory movements, cost-aware reporting, stronger multi-user controls, and validation in realistic deployment conditions. These improvements would help Crumb evolve from an academic minimum viable product into a more scalable operational platform without losing its emphasis on clear, accessible workflows for small bakeries.
+
+
 ## 7. Project Management
 
 ## 7.1. Backlog
