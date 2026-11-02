@@ -824,6 +824,10 @@ The commits of every member are in the repository history, each one naming the r
 The libraries and their pinned versions are listed in `requirements.txt`: Django 6.0.7, pandas and openpyxl. No front-end build step is needed, because the interface is made of Django templates and hand-written CSS.
 
 ## 5. Executive Project Infographic
+
+<img width="1448" alt="Infografía Crumb_ operaciones de panadería bajo control" src="https://github.com/user-attachments/assets/84c6692b-fd8d-45f0-9677-305666e199d3" />
+
+
 ## 6. Limitations and Future Work 
 
 Crumb is designed to support the day-to-day operations of small bakeries through ingredient inventory management, stock movements, expiration and low-stock alerts, production and sales records, and operational reporting. With the requirements assigned to Sprint 4 completed, the final scope also includes Excel/PDF report export (FR16), loss reporting (FR26), automatic daily closing summaries (FR27), user activity logs (FR28), notification preferences (FR29), password recovery (FR32), scheduled orders (FR34), ingredient categorization (FR35), and sales analytics (FR36).
