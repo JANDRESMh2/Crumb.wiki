@@ -749,8 +749,8 @@ Every delivered requirement is covered by automated tests, and each one was inte
 | FR13 | The Crumb system shall provide the bakery administrator with the ability to register the daily sales of baked products within 3 seconds. | Yes | 3 | Juan Manuel Ramirez Wilches |
 | FR14 | As soon as the daily sales are registered, the Crumb system shall calculate the quantity of unsold products for that day within 2 seconds. | Yes | 3 | Isabela Ruiz de la Ossa |
 | FR15 | The Crumb system shall be able to import from an Excel/spreadsheet file all the ingredient records it contains within 10 seconds. | Yes | 2 | Jose Andres Mendoza |
-| FR16a | The Crumb system shall be able to export towards an Excel file the inventory report within 10 seconds. | No | — | Juan Manuel Ramirez Wilches |
-| FR16b | The Crumb system shall be able to export towards a PDF file the inventory report within 10 seconds. | No | — | Juan Manuel Ramirez Wilches |
+| FR16a | The Crumb system shall be able to export towards an Excel file the inventory report within 10 seconds. | Si | 4 | Juan Manuel Ramirez Wilches |
+| FR16b | The Crumb system shall be able to export towards a PDF file the inventory report within 10 seconds. | Si | 4 | Juan Manuel Ramirez Wilches |
 | FR17 | The Crumb system should be able to import from a barcode scanner the ingredient's identification data during registration within 2 seconds. | Yes | 2 | Isabella Hernández Posada |
 | FR18 | As soon as a barcode is scanned, the Crumb system should auto-fill the ingredient's registration fields within 2 seconds. | Yes | 2 | Jose Andres Mendoza |
 | FR19 | The Crumb system should provide the bakery administrator with the ability to register an ingredient by taking a photo, using AI-powered recognition to identify it, within 5 seconds. | No | — | Dropped from the scope during Sprint 4 |
@@ -767,9 +767,9 @@ Every delivered requirement is covered by automated tests, and each one was inte
 | FR30 | The Crumb system should provide the bakery administrator with the ability to edit the bakery's business profile information within 3 seconds. | Yes | 3 | Isabela Ruiz de la Ossa |
 | FR31a | The Crumb system should provide the bakery administrator with the ability to register a user account within 3 seconds. | Yes | 3 | Jose Andres Mendoza |
 | FR31b | The Crumb system should provide the bakery administrator with the ability to authenticate using the registered account within 3 seconds. | Yes | 3 | Jose Andres Mendoza |
-| FR32 | The Crumb system should provide the bakery administrator with the ability to recover the account password within 3 seconds. | No | — | Jose Andres Mendoza |
-| FR33 | The Crumb system could provide the bakery administrator with the ability to view a dashboard summarizing the bakery's key inventory and sales indicators within 3 seconds. | No | — | Could have, not taken into any sprint |
-| FR34 | The Crumb system could provide the bakery administrator with the ability to schedule a future order of ingredients at least 24 hours in advance. | No | — | Could have, not taken into any sprint |
+| FR32 | The Crumb system should provide the bakery administrator with the ability to recover the account password within 3 seconds. | Yes | 4 | Juan Manuel Ramirez Wilches |
+| FR33 | The Crumb system could provide the bakery administrator with the ability to view a dashboard summarizing the bakery's key inventory and sales indicators within 3 seconds. | Yes | 4 | Jose Andres Mendoza |
+| FR34 | The Crumb system could provide the bakery administrator with the ability to schedule a future order of ingredients at least 24 hours in advance. | Yes | 4 | Isabela Ruiz de la Ossa |
 | FR35 | The Crumb system could provide the bakery administrator with the ability to categorize each ingredient by type, within 2 seconds. | Yes | 4 | Isabella Hernández Posada |
 | FR36 | The Crumb system could provide the bakery administrator with the ability to view sales analytics identifying the best-selling products within a selected period. | Yes | 4 | Isabella Hernández Posada |
 | FR37 | The Crumb system won't be able to integrate towards WhatsApp all the low-stock and expiration notifications, in this version of the project. | No | — | Won't have in this version |
