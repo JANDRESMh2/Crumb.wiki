@@ -815,7 +815,16 @@ The libraries and their pinned versions are listed in `requirements.txt`: Django
 ## 5. Executive Project Infographic
 ## 6. Limitations and Future Work 
 ## 7. Project Management
+
 ## 7.1. Backlog
+
+## 7.1. Backlog
+
+The complete product backlog (FR01–FR39, prioritised with MoSCoW) and the specification of each requirement, written with the requirements template and including its acceptance criteria, are in the [Activities](https://github.com/JANDRESMh2/Crumb/wiki/Activities) page.
+
+Every requirement has its own GitHub issue, with a single owner and its tasks, tracked on the project board: https://github.com/users/JANDRESMh2/projects/15
+
+The board carries the updated status of each item at the close of Sprint 4.
 
 <img width="2129" height="861" alt="Crumb - Components (Sprint 4) drawio (2)" src="https://github.com/user-attachments/assets/1aa7f833-ea47-4c80-bcbe-cb3b63b2ac5d" />
 
