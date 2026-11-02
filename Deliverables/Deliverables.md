@@ -782,7 +782,7 @@ Every delivered requirement is covered by automated tests, and each one was inte
 
 ### 2.1. Deployment View
 <img width="1917" height="775" alt="image" src="https://github.com/user-attachments/assets/09f0cfad-624f-4ae0-baca-0272c526fad6" />
-[Texto del enlace](https://n9.cl/2qfp5)
+<a href="https://n9.cl/2qfp5">Texto del enlace</a>
 
 ### 2.2. Implementation View
 <img width="1192" height="742" alt="image" src="https://github.com/user-attachments/assets/b8d9445b-1405-4bd4-92a8-a2fe353aaaf4" />
