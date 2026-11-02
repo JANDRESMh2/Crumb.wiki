@@ -793,10 +793,29 @@ Every delivered requirement is covered by automated tests, and each one was inte
 | The production and sales history did not say who had registered each record | Low | Stock-ins, corrections and sales are recorded with their user, and the activity log (FR28) shows them in one place |
 
 ## 4. Repository
+
+**Repository:** https://github.com/JANDRESMh2/Crumb
+
+The commits of every member are in the repository history, each one naming the requirement it develops, for example `feat(production): implement FR13 daily sales registration`.
+
+**Branching model.** `main` holds what has been reviewed and accepted; `develop` is the integration branch; every requirement is built on its own `feature/frXX-...` branch and reaches `develop` through a pull request. Each pull request describes what it adds, what a reviewer should look at, and what was deliberately left out.
+
+**Running the project.** The full instructions are in the `README.md` at the root of the repository. In short:
+
+| Step | Command |
+|---|---|
+| Create the virtual environment | `python -m venv .venv` |
+| Install the libraries | `pip install -r requirements.txt` |
+| Create the database | `python manage.py migrate` |
+| Run the application | `python manage.py runserver` |
+| Run the test suite | `python manage.py test` |
+
+The libraries and their pinned versions are listed in `requirements.txt`: Django 6.0.7, pandas and openpyxl. No front-end build step is needed, because the interface is made of Django templates and hand-written CSS.
+
 ## 5. Executive Project Infographic
-## 6. Limitations and Future Work
+## 6. Limitations and Future Work 
 ## 7. Project Management
-### 7.1. Backlog
+## 7.1. Backlog
 
 <img width="2129" height="861" alt="Crumb - Components (Sprint 4) drawio (2)" src="https://github.com/user-attachments/assets/1aa7f833-ea47-4c80-bcbe-cb3b63b2ac5d" />
 
