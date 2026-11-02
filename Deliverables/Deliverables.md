@@ -782,6 +782,7 @@ Every delivered requirement is covered by automated tests, and each one was inte
 
 ### 2.1. Deployment View
 <img width="1917" height="775" alt="image" src="https://github.com/user-attachments/assets/09f0cfad-624f-4ae0-baca-0272c526fad6" />
+[Texto del enlace](https://n9.cl/2qfp5)
 
 ### 2.2. Implementation View
 <img width="1192" height="742" alt="image" src="https://github.com/user-attachments/assets/b8d9445b-1405-4bd4-92a8-a2fe353aaaf4" />
@@ -831,5 +832,5 @@ Every requirement has its own GitHub issue, with a single owner and its tasks, t
 
 The board carries the updated status of each item at the close of Sprint 4.
 
-<img width="2129" height="861" alt="Crumb - Components (Sprint 4) drawio (2)" src="https://github.com/user-attachments/assets/1aa7f833-ea47-4c80-bcbe-cb3b63b2ac5d" />
+
 
