@@ -727,24 +727,55 @@ Every delivered requirement is covered by automated tests, and each one was inte
 
 | Analytics Feature | Data Used | Insight Generated | Decision Supported |
 |---|---|---|---|
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
+| Sales analytics (FR36) | Sales records: product, quantity sold and amount | Which products sell most often, and which bring in the most money — the two are not the same product | What to bake more of |
+| Loss reporting (FR26) | Expired ingredients with stock left, and production against sales | Where the bakery is losing money, with the overproduction valued at the price of what was not sold | What to buy less of, and how much to bake |
+| Daily closing summary (FR27) | Production and sales of every day that is already over | How much each business day produced, sold and left over | How big the daily batch should be |
+| Unsold products (FR14) | Production against sales, per product and per day | Daily overproduction, product by product | How much of each product to bake the next day |
 
 ### 1.3. Project Requirements
 
 | Requirement Identifier | Requirement Description | Developed (Yes / No) | Sprint | Responsible Team Member |
 |---|---|---|---|---|
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
+| FR01 | The Crumb system shall provide the bakery administrator with the ability to register a new ingredient, including its name, quantity, unit of measure, and expiration date, within 3 seconds. | Yes | 1 | Isabella Hernández Posada |
+| FR02 | The Crumb system shall provide the bakery administrator with the ability to select the unit of measure (kilograms, grams, units, or liters) for each ingredient at the moment of registration, restricting the selection to those four supported units, within 2 seconds. | Yes | 1 | Isabela Ruiz de la Ossa |
+| FR03 | The Crumb system shall provide the bakery administrator with the ability to edit the data of an existing ingredient within 3 seconds. | Yes | 1 | Juan Manuel Ramirez Wilches |
+| FR04 | The Crumb system shall provide the bakery administrator with the ability to delete an existing ingredient from the inventory within 2 seconds. | Yes | 1 | Juan Manuel Ramirez Wilches |
+| FR05 | The Crumb system shall provide the bakery administrator with the ability to view all the ingredients currently registered in the inventory within 3 seconds. | Yes | 1 | Jose Andres Mendoza |
+| FR06 | While an ingredient's expiration date is within the configured alert threshold, the Crumb system shall display an expiration alert to the bakery administrator within 2 seconds. | Yes | 2 | Isabela Ruiz de la Ossa |
+| FR07 | The Crumb system shall provide the bakery administrator with the ability to register a stock-in movement (ingredient purchase) within 3 seconds. | Yes | 1 | Jose Andres Mendoza |
+| FR08 | The Crumb system shall provide the bakery administrator with the ability to register the consumption of an ingredient within 3 seconds. | Yes | 2 | Isabella Hernández Posada |
+| FR09 | The Crumb system shall provide the bakery administrator with the ability to register the bakery's business profile information (name, address, contact data) during initial setup, in which at least the bakery name and address are required to complete the setup. | Yes | 1 | Isabella Hernández Posada |
+| FR10 | The Crumb system shall provide the bakery administrator with the ability to configure the low-stock threshold for each ingredient, accepting only numeric values greater than zero. | Yes | 2 | Juan Manuel Ramirez Wilches |
+| FR11 | While an ingredient's quantity is below its configured low-stock threshold, the Crumb system shall display a low-stock alert to the bakery administrator within 2 seconds. | Yes | 2 | Isabela Ruiz de la Ossa |
+| FR12 | The Crumb system shall provide the bakery administrator with the ability to register the daily production of baked products within 3 seconds. | Yes | 3 | Juan Manuel Ramirez Wilches |
+| FR13 | The Crumb system shall provide the bakery administrator with the ability to register the daily sales of baked products within 3 seconds. | Yes | 3 | Juan Manuel Ramirez Wilches |
+| FR14 | As soon as the daily sales are registered, the Crumb system shall calculate the quantity of unsold products for that day within 2 seconds. | Yes | 3 | Isabela Ruiz de la Ossa |
+| FR15 | The Crumb system shall be able to import from an Excel/spreadsheet file all the ingredient records it contains within 10 seconds. | Yes | 2 | Jose Andres Mendoza |
+| FR16a | The Crumb system shall be able to export towards an Excel file the inventory report within 10 seconds. | No | — | Juan Manuel Ramirez Wilches |
+| FR16b | The Crumb system shall be able to export towards a PDF file the inventory report within 10 seconds. | No | — | Juan Manuel Ramirez Wilches |
+| FR17 | The Crumb system should be able to import from a barcode scanner the ingredient's identification data during registration within 2 seconds. | Yes | 2 | Isabella Hernández Posada |
+| FR18 | As soon as a barcode is scanned, the Crumb system should auto-fill the ingredient's registration fields within 2 seconds. | Yes | 2 | Jose Andres Mendoza |
+| FR19 | The Crumb system should provide the bakery administrator with the ability to register an ingredient by taking a photo, using AI-powered recognition to identify it, within 5 seconds. | No | — | Dropped from the scope during Sprint 4 |
+| FR20 | After an ingredient photo is recognized, the Crumb system should provide the bakery administrator with the ability to confirm or retake the photo before completing the registration within 2 seconds. | No | — | Dropped from the scope during Sprint 4, together with FR19 |
+| FR21 | While importing an Excel/spreadsheet file, the Crumb system should validate each record, flagging any record with missing or invalid fields, within 5 seconds per file. | Yes | 3 | Jose Andres Mendoza |
+| FR22 | The Crumb system should provide the bakery administrator with the ability to search an ingredient or product by name within 2 seconds. | Yes | 1 | Isabela Ruiz de la Ossa |
+| FR23 | The Crumb system should provide the bakery administrator with the ability to manually correct the quantity of an ingredient in the inventory, logging the change with date, user, and reason, within 3 seconds. | Yes | 3 | Isabella Hernández Posada |
+| FR24 | The Crumb system should provide the bakery administrator with the ability to filter the ingredients between a start date and an end expiration date within 2 seconds. | Yes | 2 | Juan Manuel Ramirez Wilches |
+| FR25 | The Crumb system should provide the bakery administrator with the ability to view the history of all the production and sales records within 3 seconds. | Yes | 3 | Isabella Hernández Posada |
+| FR26 | The Crumb system should provide the bakery administrator with the ability to view a loss report of expired ingredients and overproduced items within 3 seconds. | Yes | 4 | Isabella Hernández Posada |
+| FR27 | As soon as the business day ends, the Crumb system should generate an automatic daily closing summary within 5 seconds. | Yes | 4 | Isabella Hernández Posada |
+| FR28 | The Crumb system should record each action performed by the bakery administrator in an activity log, including the date, time, and type of action performed, within 1 second of the action. | Yes | 4 | Isabella Hernández Posada |
+| FR29 | The Crumb system should provide the bakery administrator with the ability to configure the notification preferences for each alert type available in the system, within 2 seconds. | Yes | 4 | Isabella Hernández Posada |
+| FR30 | The Crumb system should provide the bakery administrator with the ability to edit the bakery's business profile information within 3 seconds. | Yes | 3 | Isabela Ruiz de la Ossa |
+| FR31a | The Crumb system should provide the bakery administrator with the ability to register a user account within 3 seconds. | Yes | 3 | Jose Andres Mendoza |
+| FR31b | The Crumb system should provide the bakery administrator with the ability to authenticate using the registered account within 3 seconds. | Yes | 3 | Jose Andres Mendoza |
+| FR32 | The Crumb system should provide the bakery administrator with the ability to recover the account password within 3 seconds. | No | — | Jose Andres Mendoza |
+| FR33 | The Crumb system could provide the bakery administrator with the ability to view a dashboard summarizing the bakery's key inventory and sales indicators within 3 seconds. | No | — | Could have, not taken into any sprint |
+| FR34 | The Crumb system could provide the bakery administrator with the ability to schedule a future order of ingredients at least 24 hours in advance. | No | — | Could have, not taken into any sprint |
+| FR35 | The Crumb system could provide the bakery administrator with the ability to categorize each ingredient by type, within 2 seconds. | Yes | 4 | Isabella Hernández Posada |
+| FR36 | The Crumb system could provide the bakery administrator with the ability to view sales analytics identifying the best-selling products within a selected period. | Yes | 4 | Isabella Hernández Posada |
+| FR37 | The Crumb system won't be able to integrate towards WhatsApp all the low-stock and expiration notifications, in this version of the project. | No | — | Won't have in this version |
+| FR38 | The Crumb system won't be able to identify from NFC stickers each ingredient's data, in this version of the project. | No | — | Won't have in this version |
 
 ### 1.4. Deployment Validation
 
@@ -756,13 +787,10 @@ Every delivered requirement is covered by automated tests, and each one was inte
 ## 3. Usability analysis
 | Usability Issue | Severity (High / Medium / Low) | Improvement implemented |
 |---|---|---|
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| Quantities typed with a comma were saved wrong without warning anyone: typing 9,56 stored 956, because the browser applied its own language to the number field | High | Every form now uses a shared decimal field that reads a comma and a dot the same way, and refuses an ambiguous amount such as 1,000 instead of guessing what it means |
+| The interface was only in English, while the people who use it work in Spanish | Medium | The whole interface is translated and the header carries an EN / ES switch that keeps the choice for the session. The screen now shows 13,5% and the form already accepted 12,5, so what is read and what is typed finally agree |
+| When the Product Owner tried the application he asked for the daily workflows to be quicker | Medium | Alerts can be turned off one type at a time (FR29), so the ingredient list only shows what the baker is actually watching |
+| The production and sales history did not say who had registered each record | Low | Stock-ins, corrections and sales are recorded with their user, and the activity log (FR28) shows them in one place |
 
 ## 4. Repository
 ## 5. Executive Project Infographic
