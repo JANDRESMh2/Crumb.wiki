@@ -108,3 +108,31 @@
 - Leaving part of the sprint's requirements unfinished until the day of the review.
 
 **Outcome:** two members reported problems that kept them from finishing their requirements. The professor asked both of them to resolve those issues and complete the delivery, and the definitive Sprint 3 grade will be given afterwards.
+
+## Sprint 4 — Final retrospective (03/11)
+
+**Continue (best practices to keep):**
+
+- Keeping the layered separation in every requirement: the database constraints in the models, the input checks in the forms, the business rules in the services and only the HTTP handling in the views. Four sprints in, a new requirement still has an obvious place to go, and that is why features written by different people merge without rewriting each other's code.
+- Delivering each requirement together with its tests. The suite grew from 38 in Sprint 1 to 250 in Sprint 4, and it is what lets the team change shared code without being afraid of it.
+- Reusing a rule instead of copying it. The loss report takes the expiration rule from FR06 and the unsold calculation from FR14, so when one of those definitions changes, it changes in one place.
+- Naming forms, views and screens after the requirement titles in the prioritisation table, which is what makes a requirement traceable from the backlog to the code that implements it.
+- Finding a structure for the diagrams and keeping it. This sprint there were almost no doubts about them: the three diagrams have a fixed convention for what is built and what is committed, and updating them became part of finishing a requirement instead of a task at the end.
+- Asking the professor during the sprint instead of waiting for the review. The Sprint 3 problem was resolved that way, and the project moved forward.
+
+**Start (process improvements to implement):**
+
+- Keeping one visible place with the state of the sprint. The team worked well but tracked it badly: what was finished, what was merged and what was still open lived in different heads, and it took effort every week to reconstruct it.
+- Merging pull requests while the sprint runs. Two stayed open for a week, which left work that was already finished and reviewed out of `develop`.
+- Promoting `develop` to `main` at the end of every sprint. It has been written down as an improvement since Sprint 2 and was only done at the end.
+- Committing and pushing work the same day it is written. Work that lives only in one machine is work the team cannot see, and it can be lost by a single branch change.
+
+**Stop (problems or bottlenecks to eliminate):**
+
+- Leaving requirements without a named owner. The ones that did not close this sprint are the ones nobody had clearly taken.
+- Branching new work off a branch that has not been merged yet, which forces the pull requests to be merged in a fixed order.
+- Arriving at the delivery week with sprint requirements still unstarted.
+
+**What the four sprints leave us**
+
+The project started well and the technical decisions held up: the same architecture that was designed in Deliverable 2 is the one running today, and the diagrams match the code. What cost the team was never the code, it was the organisation around it — the Sprint 3 delivery was the clearest case, and although it was resolved and the project moved forward, the pattern repeated in a smaller way in Sprint 4. The lesson is that a team can write good code and still arrive short, if nobody is keeping the state of the work visible.
