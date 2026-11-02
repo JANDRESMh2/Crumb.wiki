@@ -637,7 +637,7 @@ also meets to divide the work and review progress before each delivery.
 Crumb follows Django's MVT architecture with an additional separation between models, forms, services, views, and templates. During Sprint 3, the architecture was extended to incorporate production management and accommodate new operational requirements while preserving the existing inventory and business profile functionality.
 
 ## 1.1. Deployment Diagram
-<img width="1192" height="741" alt="image" src="https://github.com/user-attachments/assets/2f2028a0-c9c6-45ee-bc2b-ea8db85385ca" />
+<img width="1192" alt="image" src="https://github.com/user-attachments/assets/2f2028a0-c9c6-45ee-bc2b-ea8db85385ca" />
 
 Figure 1.1 – Deployment Diagram. Users access Crumb through a web browser on a PC, tablet or phone, with an optional USB/Bluetooth barcode scanner on the PC (FR17). The Django 6.0.7 application is proposed to run on a Render.com Web Service (Ubuntu 22.04, Python 3.14), with three apps (bakery, inventory and production), a front end written in plain HTML and CSS with no external framework, and a SQLite 3 database.
 
@@ -647,7 +647,7 @@ Figure 1.1 – Deployment Diagram. Users access Crumb through a web browser on a
 Crumb is organised into three functional components: bakery manages business profiles, inventory manages ingredients and stock operations, and production manages products and daily bakery operations. Each interface is identified by its corresponding functional requirement.
 
 ## 1.3. Data Model
-<img width="1832" height="1332" alt="image" src="https://github.com/user-attachments/assets/a78c8c9f-00e9-479b-8c1f-022d2cf5f5ce" />
+<img width="1832" alt="image" src="https://github.com/user-attachments/assets/a78c8c9f-00e9-479b-8c1f-022d2cf5f5ce" />
 
 Figure 1.3 – Data Model. Relational model of Crumb's SQLite database, grouped by Django app. Solid entities are part of Sprint 3: Bakery and User; UnitOfMeasure, Ingredient, AlertConfiguration, BarcodeIdentifier and StockMovement (inventory); and Product, ProductionRecord, SalesRecord and UnsoldRecord (production). Grey dashed entities are designed for upcoming sprints: ActivityLog (FR28), NotificationPreference (FR29) and DailyClosingSummary (FR27).
 
