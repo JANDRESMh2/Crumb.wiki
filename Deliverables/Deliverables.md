@@ -781,6 +781,20 @@ Every delivered requirement is covered by automated tests, and each one was inte
 
 ### 1.4. Deployment Validation
 
+this is the link: http://54.227.200.130/
+
+eployment tests:
+<img width="1898"  alt="image" src="https://github.com/user-attachments/assets/6407aa8f-bfe9-4587-ad8e-4ab425a1a738" />
+
+<img width="1913"  alt="image" src="https://github.com/user-attachments/assets/67cd3e51-caab-4214-8e64-f02094fc6953" />
+
+
+
+
+
+
+
+
 ## 2. System design
 
 ### 2.1. Deployment View
