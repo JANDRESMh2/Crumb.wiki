@@ -766,7 +766,7 @@ Every delivered requirement is covered by automated tests, and each one was inte
 | FR26 | The Crumb system should provide the bakery administrator with the ability to view a loss report of expired ingredients and overproduced items within 3 seconds. | Yes | 4 | Isabella Hernández Posada |
 | FR27 | As soon as the business day ends, the Crumb system should generate an automatic daily closing summary within 5 seconds. | Yes | 4 | Isabella Hernández Posada |
 | FR28 | The Crumb system should record each action performed by the bakery administrator in an activity log, including the date, time, and type of action performed, within 1 second of the action. | Yes | 4 | Isabella Hernández Posada |
-| FR29 | The Crumb system should provide the bakery administrator with the ability to configure the notification preferences for each alert type available in the system, within 2 seconds. | Yes | 4 | Isabella Hernández Posada |
+| FR29 | The Crumb system should provide the bakery administrator with the ability to configure the notification preferences for each alert type available in the system, within 2 seconds. | Yes | 4 | Isabela Ruiz de la Ossa |
 | FR30 | The Crumb system should provide the bakery administrator with the ability to edit the bakery's business profile information within 3 seconds. | Yes | 3 | Isabela Ruiz de la Ossa |
 | FR31a | The Crumb system should provide the bakery administrator with the ability to register a user account within 3 seconds. | Yes | 3 | Jose Andres Mendoza |
 | FR31b | The Crumb system should provide the bakery administrator with the ability to authenticate using the registered account within 3 seconds. | Yes | 3 | Jose Andres Mendoza |
